@@ -1,0 +1,27 @@
+{
+  "name": "shokoutts",
+  "version": "0.5.0",
+  "description": "ShokouTTSv0.5 · 离线拟音的规则式声源与共振峰合成器",
+  "license": "MIT",
+  "author": "ShokouP",
+  "type": "commonjs",
+  "main": "index.js",
+  "bin": {
+    "shokoutts": "tools/render.js"
+  },
+  "files": [
+    "index.js",
+    "engine/notation.js",
+    "engine/voice.js",
+    "tools/render.js",
+    "API.md",
+    "test/*.test.js"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node tools/render.js water.wav"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}
