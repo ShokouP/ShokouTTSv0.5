@@ -1,0 +1,10 @@
+# Tested direct dependencies, CPython 3.10.20. Install matching PyTorch wheel first.
+torch==2.12.1
+numpy==2.2.6
+scipy==1.15.3
+safetensors==0.5.2
+soundfile==0.13.1
+pyworld==0.3.5
+setuptools==80.9.0
+# Required only for corpus preparation
+praat-parselmouth==0.4.7

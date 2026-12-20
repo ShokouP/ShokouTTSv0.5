@@ -1,0 +1,11 @@
+{
+  "analysis":"post-hoc validation-only factorial acoustic diagnosis. Both endpoints are known. No further model selection, threshold setting, training, test synthesis or package. No change to the guard decision.",
+  "version":1,
+  "source":"work/training/results/guard/selection.json",
+  "seeds":[2795,4021,8481,1957,6037],
+  "items":"all 534 validation recording IDs, 89 base groups, six tones. No filtering based on outputs.",
+  "factors":{"1":"replace cells [0,20) starting edge spectrum and voicing probability","2":"replace [20,32) early voiced region spectrum and voicing probability","4":"replace three log-duration predictions, always leave the last duration unchanged"},
+  "check":"verify all other channels invariant, all later cells unchanged; CPU full endpoints compared with archived validation score files. Include all eight hybrids, average over six factor orders (Shapley) for signed contributions; report net and compensating movements. No new training.",
+  "measure":"frozen classifier joint and segment decisions, and absolute total duration deviation in ms. Predictions on synthetic hybrids cannot prove phonetic causes. Report separately validation-based spectral MAE in dB against aligned target envelope per cell: raw and subtracting per-frame average. Never infer human perception.",
+  "notes":"20/66/10 cells are warped using estimated pitch anchors. They are not manual segment boundaries. Splicing aligned output may create artificial edges and the full-clip classifier can reweight a whole syllable even when the back is untouched."
+}

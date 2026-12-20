@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+/data/
+/results/
+/cache/
+*.safetensors
+.env*
+*.npz
+*.wav
+*.mp3
+*.opus
