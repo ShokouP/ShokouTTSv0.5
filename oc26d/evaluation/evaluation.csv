@@ -1,0 +1,325 @@
+﻿实验,方案,编号,测量,参照或组别,时长,类别,数值,分母或备注
+OC26,A 原参照,prior,开发综合,开发,预测,全部和长 aa,0.22139784350163408,六类等权
+OC26,A 原参照,prior,整音节平均绝对误差,test,预测,mean,0.22252622124982627,对应韵尾宏平均
+OC26,A 原参照,prior,整音节平均绝对误差,test,预测,four,0.22481227066622447,对应韵尾宏平均
+OC26,A 原参照,prior,整音节平均绝对误差,test,预测,ng-n,0.22916681937751793,对应韵尾宏平均
+OC26,A 原参照,prior,整音节平均绝对误差,test,预测,t-k,0.22045772195493102,对应韵尾宏平均
+OC26,A 原参照,prior,单种子四尾误差,test,预测,212067,0.23274424224160165,单次
+OC26,A 原参照,prior,单种子四尾误差,test,预测,212081,0.23031754597160584,单次
+OC26,A 原参照,prior,单种子四尾误差,test,预测,212111,0.23447224255962057,单次
+OC26,A 原参照,prior,整音节平均绝对误差,nl,预测,mean,0.22417361537615457,对应韵尾宏平均
+OC26,A 原参照,prior,整音节平均绝对误差,nl,预测,four,0.22434704036762318,对应韵尾宏平均
+OC26,A 原参照,prior,整音节平均绝对误差,nl,预测,ng-n,0.27447662005821866,对应韵尾宏平均
+OC26,A 原参照,prior,整音节平均绝对误差,nl,预测,t-k,0.1742174606770277,对应韵尾宏平均
+OC26,A 原参照,prior,单种子四尾误差,nl,预测,212067,0.23368299628297487,单次
+OC26,A 原参照,prior,单种子四尾误差,nl,预测,212081,0.23622256920983392,单次
+OC26,A 原参照,prior,单种子四尾误差,nl,预测,212111,0.23314261063933372,单次
+OC26,A 原参照,prior,signal 差分误差,cameron,free,ŋ−n,0.18810804,零差 0.19886463
+OC26,A 原参照,prior,signal 差分误差,cameron,free,t−k,0.16399885,零差 0.09378415
+OC26,A 原参照,prior,world 差分误差,cameron,free,ŋ−n,0.22577632,零差 0.24009293
+OC26,A 原参照,prior,world 差分误差,cameron,free,t−k,0.20964953,零差 0.11539137
+OC26,A 原参照,prior,signal 差分误差,cameron,equal,ŋ−n,0.20324832,零差 0.19886463
+OC26,A 原参照,prior,signal 差分误差,cameron,equal,t−k,0.16198529,零差 0.09378415
+OC26,A 原参照,prior,world 差分误差,cameron,equal,ŋ−n,0.23308645,零差 0.24009293
+OC26,A 原参照,prior,world 差分误差,cameron,equal,t−k,0.16720757,零差 0.11539137
+OC26,A 原参照,prior,signal 差分误差,cameron_edges,free,ŋ−n,0.19551884,零差 0.18522321
+OC26,A 原参照,prior,signal 差分误差,cameron_edges,free,t−k,0.16399885,零差 0.09378415
+OC26,A 原参照,prior,world 差分误差,cameron_edges,free,ŋ−n,0.22930671,零差 0.23660244
+OC26,A 原参照,prior,world 差分误差,cameron_edges,free,t−k,0.20964953,零差 0.11539137
+OC26,A 原参照,prior,signal 差分误差,cameron_edges,equal,ŋ−n,0.2106669,零差 0.18522321
+OC26,A 原参照,prior,signal 差分误差,cameron_edges,equal,t−k,0.16198529,零差 0.09378415
+OC26,A 原参照,prior,world 差分误差,cameron_edges,equal,ŋ−n,0.2376893,零差 0.23660244
+OC26,A 原参照,prior,world 差分误差,cameron_edges,equal,t−k,0.16720757,零差 0.11539137
+OC26,A 原参照,prior,signal 差分误差,previous,free,ŋ−n,0.2039932,零差 0.10765
+OC26,A 原参照,prior,signal 差分误差,previous,free,t−k,0.20665125,零差 0.09173918
+OC26,A 原参照,prior,world 差分误差,previous,free,ŋ−n,0.19837886,零差 0.11400986
+OC26,A 原参照,prior,world 差分误差,previous,free,t−k,0.28413827,零差 0.13233378
+OC26,A 原参照,prior,signal 差分误差,previous,equal,ŋ−n,0.22018527,零差 0.10765
+OC26,A 原参照,prior,signal 差分误差,previous,equal,t−k,0.20462358,零差 0.09173918
+OC26,A 原参照,prior,world 差分误差,previous,equal,ŋ−n,0.20684118,零差 0.11400986
+OC26,A 原参照,prior,world 差分误差,previous,equal,t−k,0.23939205,零差 0.13233378
+OC26,A 原参照,prior,六选一命中数,forms,OC07,合计,101,101
+OC26,A 原参照,prior,六选一命中数,forms,OC07,m,8,8
+OC26,A 原参照,prior,六选一命中数,forms,OC07,n,20,20
+OC26,A 原参照,prior,六选一命中数,forms,OC07,ŋ,22,22
+OC26,A 原参照,prior,六选一命中数,forms,OC07,p,8,8
+OC26,A 原参照,prior,六选一命中数,forms,OC07,t,20,20
+OC26,A 原参照,prior,六选一命中数,forms,OC07,k,23,23
+OC26,A 原参照,prior,六选一命中数,forms,OC17,合计,81,101
+OC26,A 原参照,prior,六选一命中数,forms,OC17,m,1,8
+OC26,A 原参照,prior,六选一命中数,forms,OC17,n,13,20
+OC26,A 原参照,prior,六选一命中数,forms,OC17,ŋ,22,22
+OC26,A 原参照,prior,六选一命中数,forms,OC17,p,8,8
+OC26,A 原参照,prior,六选一命中数,forms,OC17,t,20,20
+OC26,A 原参照,prior,六选一命中数,forms,OC17,k,17,23
+OC26,A 原参照,prior,六选一命中数,free,OC07,合计,108,108
+OC26,A 原参照,prior,六选一命中数,free,OC07,m,18,18
+OC26,A 原参照,prior,六选一命中数,free,OC07,n,18,18
+OC26,A 原参照,prior,六选一命中数,free,OC07,ŋ,18,18
+OC26,A 原参照,prior,六选一命中数,free,OC07,p,18,18
+OC26,A 原参照,prior,六选一命中数,free,OC07,t,18,18
+OC26,A 原参照,prior,六选一命中数,free,OC07,k,18,18
+OC26,A 原参照,prior,六选一命中数,free,OC17,合计,54,108
+OC26,A 原参照,prior,六选一命中数,free,OC17,m,0,18
+OC26,A 原参照,prior,六选一命中数,free,OC17,n,0,18
+OC26,A 原参照,prior,六选一命中数,free,OC17,ŋ,18,18
+OC26,A 原参照,prior,六选一命中数,free,OC17,p,18,18
+OC26,A 原参照,prior,六选一命中数,free,OC17,t,18,18
+OC26,A 原参照,prior,六选一命中数,free,OC17,k,0,18
+OC26,A 原参照,prior,六选一命中数,equal,OC07,合计,105,108
+OC26,A 原参照,prior,六选一命中数,equal,OC07,m,18,18
+OC26,A 原参照,prior,六选一命中数,equal,OC07,n,15,18
+OC26,A 原参照,prior,六选一命中数,equal,OC07,ŋ,18,18
+OC26,A 原参照,prior,六选一命中数,equal,OC07,p,18,18
+OC26,A 原参照,prior,六选一命中数,equal,OC07,t,18,18
+OC26,A 原参照,prior,六选一命中数,equal,OC07,k,18,18
+OC26,A 原参照,prior,六选一命中数,equal,OC17,合计,54,108
+OC26,A 原参照,prior,六选一命中数,equal,OC17,m,0,18
+OC26,A 原参照,prior,六选一命中数,equal,OC17,n,0,18
+OC26,A 原参照,prior,六选一命中数,equal,OC17,ŋ,18,18
+OC26,A 原参照,prior,六选一命中数,equal,OC17,p,18,18
+OC26,A 原参照,prior,六选一命中数,equal,OC17,t,18,18
+OC26,A 原参照,prior,六选一命中数,equal,OC17,k,0,18
+OC26,B 新鼻尾,nasal,开发综合,开发,预测,全部和长 aa,0.22127425070438123,六类等权
+OC26,B 新鼻尾,nasal,整音节平均绝对误差,test,预测,mean,0.22243832300207764,对应韵尾宏平均
+OC26,B 新鼻尾,nasal,整音节平均绝对误差,test,预测,four,0.22473261360644592,对应韵尾宏平均
+OC26,B 新鼻尾,nasal,整音节平均绝对误差,test,预测,ng-n,0.22903763865813231,对应韵尾宏平均
+OC26,B 新鼻尾,nasal,整音节平均绝对误差,test,预测,t-k,0.22042758855475952,对应韵尾宏平均
+OC26,B 新鼻尾,nasal,单种子四尾误差,test,预测,212067,0.23272334609479656,单次
+OC26,B 新鼻尾,nasal,单种子四尾误差,test,预测,212081,0.23018949148858006,单次
+OC26,B 新鼻尾,nasal,单种子四尾误差,test,预测,212111,0.2344160285180584,单次
+OC26,B 新鼻尾,nasal,整音节平均绝对误差,nl,预测,mean,0.22398546317385304,对应韵尾宏平均
+OC26,B 新鼻尾,nasal,整音节平均绝对误差,nl,预测,four,0.22421987851460776,对应韵尾宏平均
+OC26,B 新鼻尾,nasal,整音节平均绝对误差,nl,预测,ng-n,0.2742832551399867,对应韵尾宏平均
+OC26,B 新鼻尾,nasal,整音节平均绝对误差,nl,预测,t-k,0.17415650188922882,对应韵尾宏平均
+OC26,B 新鼻尾,nasal,单种子四尾误差,nl,预测,212067,0.23380125065644583,单次
+OC26,B 新鼻尾,nasal,单种子四尾误差,nl,预测,212081,0.23617159233738977,单次
+OC26,B 新鼻尾,nasal,单种子四尾误差,nl,预测,212111,0.23271798497686783,单次
+OC26,B 新鼻尾,nasal,signal 差分误差,cameron,free,ŋ−n,0.20257764,零差 0.19886463
+OC26,B 新鼻尾,nasal,signal 差分误差,cameron,free,t−k,0.16416175,零差 0.09378415
+OC26,B 新鼻尾,nasal,world 差分误差,cameron,free,ŋ−n,0.24407619,零差 0.24009293
+OC26,B 新鼻尾,nasal,world 差分误差,cameron,free,t−k,0.20956318,零差 0.11539137
+OC26,B 新鼻尾,nasal,signal 差分误差,cameron,equal,ŋ−n,0.21378372,零差 0.19886463
+OC26,B 新鼻尾,nasal,signal 差分误差,cameron,equal,t−k,0.16219043,零差 0.09378415
+OC26,B 新鼻尾,nasal,world 差分误差,cameron,equal,ŋ−n,0.24703252,零差 0.24009293
+OC26,B 新鼻尾,nasal,world 差分误差,cameron,equal,t−k,0.16672791,零差 0.11539137
+OC26,B 新鼻尾,nasal,signal 差分误差,cameron_edges,free,ŋ−n,0.20832133,零差 0.18522321
+OC26,B 新鼻尾,nasal,signal 差分误差,cameron_edges,free,t−k,0.16416175,零差 0.09378415
+OC26,B 新鼻尾,nasal,world 差分误差,cameron_edges,free,ŋ−n,0.24680754,零差 0.23660244
+OC26,B 新鼻尾,nasal,world 差分误差,cameron_edges,free,t−k,0.20956318,零差 0.11539137
+OC26,B 新鼻尾,nasal,signal 差分误差,cameron_edges,equal,ŋ−n,0.21982496,零差 0.18522321
+OC26,B 新鼻尾,nasal,signal 差分误差,cameron_edges,equal,t−k,0.16219043,零差 0.09378415
+OC26,B 新鼻尾,nasal,world 差分误差,cameron_edges,equal,ŋ−n,0.25130484,零差 0.23660244
+OC26,B 新鼻尾,nasal,world 差分误差,cameron_edges,equal,t−k,0.16672791,零差 0.11539137
+OC26,B 新鼻尾,nasal,signal 差分误差,previous,free,ŋ−n,0.2000634,零差 0.10765
+OC26,B 新鼻尾,nasal,signal 差分误差,previous,free,t−k,0.20717077,零差 0.09173918
+OC26,B 新鼻尾,nasal,world 差分误差,previous,free,ŋ−n,0.18547169,零差 0.11400986
+OC26,B 新鼻尾,nasal,world 差分误差,previous,free,t−k,0.284276,零差 0.13233378
+OC26,B 新鼻尾,nasal,signal 差分误差,previous,equal,ŋ−n,0.21407278,零差 0.10765
+OC26,B 新鼻尾,nasal,signal 差分误差,previous,equal,t−k,0.2051766,零差 0.09173918
+OC26,B 新鼻尾,nasal,world 差分误差,previous,equal,ŋ−n,0.19606306,零差 0.11400986
+OC26,B 新鼻尾,nasal,world 差分误差,previous,equal,t−k,0.2393584,零差 0.13233378
+OC26,B 新鼻尾,nasal,六选一命中数,forms,OC07,合计,101,101
+OC26,B 新鼻尾,nasal,六选一命中数,forms,OC07,m,8,8
+OC26,B 新鼻尾,nasal,六选一命中数,forms,OC07,n,20,20
+OC26,B 新鼻尾,nasal,六选一命中数,forms,OC07,ŋ,22,22
+OC26,B 新鼻尾,nasal,六选一命中数,forms,OC07,p,8,8
+OC26,B 新鼻尾,nasal,六选一命中数,forms,OC07,t,20,20
+OC26,B 新鼻尾,nasal,六选一命中数,forms,OC07,k,23,23
+OC26,B 新鼻尾,nasal,六选一命中数,forms,OC17,合计,81,101
+OC26,B 新鼻尾,nasal,六选一命中数,forms,OC17,m,1,8
+OC26,B 新鼻尾,nasal,六选一命中数,forms,OC17,n,13,20
+OC26,B 新鼻尾,nasal,六选一命中数,forms,OC17,ŋ,22,22
+OC26,B 新鼻尾,nasal,六选一命中数,forms,OC17,p,8,8
+OC26,B 新鼻尾,nasal,六选一命中数,forms,OC17,t,20,20
+OC26,B 新鼻尾,nasal,六选一命中数,forms,OC17,k,17,23
+OC26,B 新鼻尾,nasal,六选一命中数,free,OC07,合计,108,108
+OC26,B 新鼻尾,nasal,六选一命中数,free,OC07,m,18,18
+OC26,B 新鼻尾,nasal,六选一命中数,free,OC07,n,18,18
+OC26,B 新鼻尾,nasal,六选一命中数,free,OC07,ŋ,18,18
+OC26,B 新鼻尾,nasal,六选一命中数,free,OC07,p,18,18
+OC26,B 新鼻尾,nasal,六选一命中数,free,OC07,t,18,18
+OC26,B 新鼻尾,nasal,六选一命中数,free,OC07,k,18,18
+OC26,B 新鼻尾,nasal,六选一命中数,free,OC17,合计,54,108
+OC26,B 新鼻尾,nasal,六选一命中数,free,OC17,m,0,18
+OC26,B 新鼻尾,nasal,六选一命中数,free,OC17,n,0,18
+OC26,B 新鼻尾,nasal,六选一命中数,free,OC17,ŋ,18,18
+OC26,B 新鼻尾,nasal,六选一命中数,free,OC17,p,18,18
+OC26,B 新鼻尾,nasal,六选一命中数,free,OC17,t,18,18
+OC26,B 新鼻尾,nasal,六选一命中数,free,OC17,k,0,18
+OC26,B 新鼻尾,nasal,六选一命中数,equal,OC07,合计,102,108
+OC26,B 新鼻尾,nasal,六选一命中数,equal,OC07,m,18,18
+OC26,B 新鼻尾,nasal,六选一命中数,equal,OC07,n,12,18
+OC26,B 新鼻尾,nasal,六选一命中数,equal,OC07,ŋ,18,18
+OC26,B 新鼻尾,nasal,六选一命中数,equal,OC07,p,18,18
+OC26,B 新鼻尾,nasal,六选一命中数,equal,OC07,t,18,18
+OC26,B 新鼻尾,nasal,六选一命中数,equal,OC07,k,18,18
+OC26,B 新鼻尾,nasal,六选一命中数,equal,OC17,合计,54,108
+OC26,B 新鼻尾,nasal,六选一命中数,equal,OC17,m,0,18
+OC26,B 新鼻尾,nasal,六选一命中数,equal,OC17,n,0,18
+OC26,B 新鼻尾,nasal,六选一命中数,equal,OC17,ŋ,18,18
+OC26,B 新鼻尾,nasal,六选一命中数,equal,OC17,p,18,18
+OC26,B 新鼻尾,nasal,六选一命中数,equal,OC17,t,18,18
+OC26,B 新鼻尾,nasal,六选一命中数,equal,OC17,k,0,18
+OC26,C 新塞尾,stop,开发综合,开发,预测,全部和长 aa,0.22139327749609947,六类等权
+OC26,C 新塞尾,stop,整音节平均绝对误差,test,预测,mean,0.22252259921674947,对应韵尾宏平均
+OC26,C 新塞尾,stop,整音节平均绝对误差,test,预测,four,0.22481104267107976,对应韵尾宏平均
+OC26,C 新塞尾,stop,整音节平均绝对误差,test,预测,ng-n,0.2292509080108368,对应韵尾宏平均
+OC26,C 新塞尾,stop,整音节平均绝对误差,test,预测,t-k,0.22037117733132272,对应韵尾宏平均
+OC26,C 新塞尾,stop,单种子四尾误差,test,预测,212067,0.23289995844789055,单次
+OC26,C 新塞尾,stop,单种子四尾误差,test,预测,212081,0.23027929223727367,单次
+OC26,C 新塞尾,stop,单种子四尾误差,test,预测,212111,0.23442747721557222,单次
+OC26,C 新塞尾,stop,整音节平均绝对误差,nl,预测,mean,0.22416314027375642,对应韵尾宏平均
+OC26,C 新塞尾,stop,整音节平均绝对误差,nl,预测,four,0.22439488427092633,对应韵尾宏平均
+OC26,C 新塞尾,stop,整音节平均绝对误差,nl,预测,ng-n,0.2746949605643749,对应韵尾宏平均
+OC26,C 新塞尾,stop,整音节平均绝对误差,nl,预测,t-k,0.17409480797747773,对应韵尾宏平均
+OC26,C 新塞尾,stop,单种子四尾误差,nl,预测,212067,0.2334724316994349,单次
+OC26,C 新塞尾,stop,单种子四尾误差,nl,预测,212081,0.23629876909156639,单次
+OC26,C 新塞尾,stop,单种子四尾误差,nl,预测,212111,0.23324322824676832,单次
+OC26,C 新塞尾,stop,signal 差分误差,cameron,free,ŋ−n,0.18839182,零差 0.19886463
+OC26,C 新塞尾,stop,signal 差分误差,cameron,free,t−k,0.15137005,零差 0.09378415
+OC26,C 新塞尾,stop,world 差分误差,cameron,free,ŋ−n,0.22744693,零差 0.24009293
+OC26,C 新塞尾,stop,world 差分误差,cameron,free,t−k,0.20198189,零差 0.11539137
+OC26,C 新塞尾,stop,signal 差分误差,cameron,equal,ŋ−n,0.20365915,零差 0.19886463
+OC26,C 新塞尾,stop,signal 差分误差,cameron,equal,t−k,0.14889972,零差 0.09378415
+OC26,C 新塞尾,stop,world 差分误差,cameron,equal,ŋ−n,0.2332549,零差 0.24009293
+OC26,C 新塞尾,stop,world 差分误差,cameron,equal,t−k,0.15644578,零差 0.11539137
+OC26,C 新塞尾,stop,signal 差分误差,cameron_edges,free,ŋ−n,0.19579581,零差 0.18522321
+OC26,C 新塞尾,stop,signal 差分误差,cameron_edges,free,t−k,0.15137005,零差 0.09378415
+OC26,C 新塞尾,stop,world 差分误差,cameron_edges,free,ŋ−n,0.23093646,零差 0.23660244
+OC26,C 新塞尾,stop,world 差分误差,cameron_edges,free,t−k,0.20198189,零差 0.11539137
+OC26,C 新塞尾,stop,signal 差分误差,cameron_edges,equal,ŋ−n,0.21089606,零差 0.18522321
+OC26,C 新塞尾,stop,signal 差分误差,cameron_edges,equal,t−k,0.14889972,零差 0.09378415
+OC26,C 新塞尾,stop,world 差分误差,cameron_edges,equal,ŋ−n,0.23779446,零差 0.23660244
+OC26,C 新塞尾,stop,world 差分误差,cameron_edges,equal,t−k,0.15644578,零差 0.11539137
+OC26,C 新塞尾,stop,signal 差分误差,previous,free,ŋ−n,0.20436055,零差 0.10765
+OC26,C 新塞尾,stop,signal 差分误差,previous,free,t−k,0.18838699,零差 0.09173918
+OC26,C 新塞尾,stop,world 差分误差,previous,free,ŋ−n,0.19812753,零差 0.11400986
+OC26,C 新塞尾,stop,world 差分误差,previous,free,t−k,0.26592617,零差 0.13233378
+OC26,C 新塞尾,stop,signal 差分误差,previous,equal,ŋ−n,0.22093516,零差 0.10765
+OC26,C 新塞尾,stop,signal 差分误差,previous,equal,t−k,0.18585425,零差 0.09173918
+OC26,C 新塞尾,stop,world 差分误差,previous,equal,ŋ−n,0.20615099,零差 0.11400986
+OC26,C 新塞尾,stop,world 差分误差,previous,equal,t−k,0.21848536,零差 0.13233378
+OC26,C 新塞尾,stop,六选一命中数,forms,OC07,合计,101,101
+OC26,C 新塞尾,stop,六选一命中数,forms,OC07,m,8,8
+OC26,C 新塞尾,stop,六选一命中数,forms,OC07,n,20,20
+OC26,C 新塞尾,stop,六选一命中数,forms,OC07,ŋ,22,22
+OC26,C 新塞尾,stop,六选一命中数,forms,OC07,p,8,8
+OC26,C 新塞尾,stop,六选一命中数,forms,OC07,t,20,20
+OC26,C 新塞尾,stop,六选一命中数,forms,OC07,k,23,23
+OC26,C 新塞尾,stop,六选一命中数,forms,OC17,合计,81,101
+OC26,C 新塞尾,stop,六选一命中数,forms,OC17,m,1,8
+OC26,C 新塞尾,stop,六选一命中数,forms,OC17,n,13,20
+OC26,C 新塞尾,stop,六选一命中数,forms,OC17,ŋ,22,22
+OC26,C 新塞尾,stop,六选一命中数,forms,OC17,p,8,8
+OC26,C 新塞尾,stop,六选一命中数,forms,OC17,t,20,20
+OC26,C 新塞尾,stop,六选一命中数,forms,OC17,k,17,23
+OC26,C 新塞尾,stop,六选一命中数,free,OC07,合计,108,108
+OC26,C 新塞尾,stop,六选一命中数,free,OC07,m,18,18
+OC26,C 新塞尾,stop,六选一命中数,free,OC07,n,18,18
+OC26,C 新塞尾,stop,六选一命中数,free,OC07,ŋ,18,18
+OC26,C 新塞尾,stop,六选一命中数,free,OC07,p,18,18
+OC26,C 新塞尾,stop,六选一命中数,free,OC07,t,18,18
+OC26,C 新塞尾,stop,六选一命中数,free,OC07,k,18,18
+OC26,C 新塞尾,stop,六选一命中数,free,OC17,合计,54,108
+OC26,C 新塞尾,stop,六选一命中数,free,OC17,m,0,18
+OC26,C 新塞尾,stop,六选一命中数,free,OC17,n,0,18
+OC26,C 新塞尾,stop,六选一命中数,free,OC17,ŋ,18,18
+OC26,C 新塞尾,stop,六选一命中数,free,OC17,p,18,18
+OC26,C 新塞尾,stop,六选一命中数,free,OC17,t,18,18
+OC26,C 新塞尾,stop,六选一命中数,free,OC17,k,0,18
+OC26,C 新塞尾,stop,六选一命中数,equal,OC07,合计,105,108
+OC26,C 新塞尾,stop,六选一命中数,equal,OC07,m,18,18
+OC26,C 新塞尾,stop,六选一命中数,equal,OC07,n,15,18
+OC26,C 新塞尾,stop,六选一命中数,equal,OC07,ŋ,18,18
+OC26,C 新塞尾,stop,六选一命中数,equal,OC07,p,18,18
+OC26,C 新塞尾,stop,六选一命中数,equal,OC07,t,18,18
+OC26,C 新塞尾,stop,六选一命中数,equal,OC07,k,18,18
+OC26,C 新塞尾,stop,六选一命中数,equal,OC17,合计,54,108
+OC26,C 新塞尾,stop,六选一命中数,equal,OC17,m,0,18
+OC26,C 新塞尾,stop,六选一命中数,equal,OC17,n,0,18
+OC26,C 新塞尾,stop,六选一命中数,equal,OC17,ŋ,18,18
+OC26,C 新塞尾,stop,六选一命中数,equal,OC17,p,18,18
+OC26,C 新塞尾,stop,六选一命中数,equal,OC17,t,18,18
+OC26,C 新塞尾,stop,六选一命中数,equal,OC17,k,0,18
+OC26,D 两组同加,both,开发综合,开发,预测,全部和长 aa,0.22126459971898135,六类等权
+OC26,D 两组同加,both,整音节平均绝对误差,test,预测,mean,0.2224371482543113,对应韵尾宏平均
+OC26,D 两组同加,both,整音节平均绝对误差,test,预测,four,0.22473237657725245,对应韵尾宏平均
+OC26,D 两组同加,both,整音节平均绝对误差,test,预测,ng-n,0.22911739866043024,对应韵尾宏平均
+OC26,D 两组同加,both,整音节平均绝对误差,test,预测,t-k,0.22034735449407467,对应韵尾宏平均
+OC26,D 两组同加,both,单种子四尾误差,test,预测,212067,0.23288009737858412,单次
+OC26,D 两组同加,both,单种子四尾误差,test,预测,212081,0.2301597189874672,单次
+OC26,D 两组同加,both,单种子四尾误差,test,预测,212111,0.2343650447092304,单次
+OC26,D 两组同加,both,整音节平均绝对误差,nl,预测,mean,0.22395822467903295,对应韵尾宏平均
+OC26,D 两组同加,both,整音节平均绝对误差,nl,预测,four,0.22420836488405863,对应韵尾宏平均
+OC26,D 两组同加,both,整音节平均绝对误差,nl,预测,ng-n,0.2743731041749318,对应韵尾宏平均
+OC26,D 两组同加,both,整音节平均绝对误差,nl,预测,t-k,0.17404362559318542,对应韵尾宏平均
+OC26,D 两组同加,both,单种子四尾误差,nl,预测,212067,0.2335126136119167,单次
+OC26,D 两组同加,both,单种子四尾误差,nl,预测,212081,0.23619730894764265,单次
+OC26,D 两组同加,both,单种子四尾误差,nl,预测,212111,0.232824449116985,单次
+OC26,D 两组同加,both,signal 差分误差,cameron,free,ŋ−n,0.20238829,零差 0.19886463
+OC26,D 两组同加,both,signal 差分误差,cameron,free,t−k,0.15145168,零差 0.09378415
+OC26,D 两组同加,both,world 差分误差,cameron,free,ŋ−n,0.24435288,零差 0.24009293
+OC26,D 两组同加,both,world 差分误差,cameron,free,t−k,0.20159408,零差 0.11539137
+OC26,D 两组同加,both,signal 差分误差,cameron,equal,ŋ−n,0.21378176,零差 0.19886463
+OC26,D 两组同加,both,signal 差分误差,cameron,equal,t−k,0.1490849,零差 0.09378415
+OC26,D 两组同加,both,world 差分误差,cameron,equal,ŋ−n,0.24730281,零差 0.24009293
+OC26,D 两组同加,both,world 差分误差,cameron,equal,t−k,0.15584121,零差 0.11539137
+OC26,D 两组同加,both,signal 差分误差,cameron_edges,free,ŋ−n,0.20787319,零差 0.18522321
+OC26,D 两组同加,both,signal 差分误差,cameron_edges,free,t−k,0.15145168,零差 0.09378415
+OC26,D 两组同加,both,world 差分误差,cameron_edges,free,ŋ−n,0.24698303,零差 0.23660244
+OC26,D 两组同加,both,world 差分误差,cameron_edges,free,t−k,0.20159408,零差 0.11539137
+OC26,D 两组同加,both,signal 差分误差,cameron_edges,equal,ŋ−n,0.21975334,零差 0.18522321
+OC26,D 两组同加,both,signal 差分误差,cameron_edges,equal,t−k,0.1490849,零差 0.09378415
+OC26,D 两组同加,both,world 差分误差,cameron_edges,equal,ŋ−n,0.2514923,零差 0.23660244
+OC26,D 两组同加,both,world 差分误差,cameron_edges,equal,t−k,0.15584121,零差 0.11539137
+OC26,D 两组同加,both,signal 差分误差,previous,free,ŋ−n,0.19894991,零差 0.10765
+OC26,D 两组同加,both,signal 差分误差,previous,free,t−k,0.1886308,零差 0.09173918
+OC26,D 两组同加,both,world 差分误差,previous,free,ŋ−n,0.18496614,零差 0.11400986
+OC26,D 两组同加,both,world 差分误差,previous,free,t−k,0.26592498,零差 0.13233378
+OC26,D 两组同加,both,signal 差分误差,previous,equal,ŋ−n,0.21390851,零差 0.10765
+OC26,D 两组同加,both,signal 差分误差,previous,equal,t−k,0.18610485,零差 0.09173918
+OC26,D 两组同加,both,world 差分误差,previous,equal,ŋ−n,0.19576198,零差 0.11400986
+OC26,D 两组同加,both,world 差分误差,previous,equal,t−k,0.2179884,零差 0.13233378
+OC26,D 两组同加,both,六选一命中数,forms,OC07,合计,101,101
+OC26,D 两组同加,both,六选一命中数,forms,OC07,m,8,8
+OC26,D 两组同加,both,六选一命中数,forms,OC07,n,20,20
+OC26,D 两组同加,both,六选一命中数,forms,OC07,ŋ,22,22
+OC26,D 两组同加,both,六选一命中数,forms,OC07,p,8,8
+OC26,D 两组同加,both,六选一命中数,forms,OC07,t,20,20
+OC26,D 两组同加,both,六选一命中数,forms,OC07,k,23,23
+OC26,D 两组同加,both,六选一命中数,forms,OC17,合计,81,101
+OC26,D 两组同加,both,六选一命中数,forms,OC17,m,1,8
+OC26,D 两组同加,both,六选一命中数,forms,OC17,n,13,20
+OC26,D 两组同加,both,六选一命中数,forms,OC17,ŋ,22,22
+OC26,D 两组同加,both,六选一命中数,forms,OC17,p,8,8
+OC26,D 两组同加,both,六选一命中数,forms,OC17,t,20,20
+OC26,D 两组同加,both,六选一命中数,forms,OC17,k,17,23
+OC26,D 两组同加,both,六选一命中数,free,OC07,合计,105,108
+OC26,D 两组同加,both,六选一命中数,free,OC07,m,18,18
+OC26,D 两组同加,both,六选一命中数,free,OC07,n,15,18
+OC26,D 两组同加,both,六选一命中数,free,OC07,ŋ,18,18
+OC26,D 两组同加,both,六选一命中数,free,OC07,p,18,18
+OC26,D 两组同加,both,六选一命中数,free,OC07,t,18,18
+OC26,D 两组同加,both,六选一命中数,free,OC07,k,18,18
+OC26,D 两组同加,both,六选一命中数,free,OC17,合计,54,108
+OC26,D 两组同加,both,六选一命中数,free,OC17,m,0,18
+OC26,D 两组同加,both,六选一命中数,free,OC17,n,0,18
+OC26,D 两组同加,both,六选一命中数,free,OC17,ŋ,18,18
+OC26,D 两组同加,both,六选一命中数,free,OC17,p,18,18
+OC26,D 两组同加,both,六选一命中数,free,OC17,t,18,18
+OC26,D 两组同加,both,六选一命中数,free,OC17,k,0,18
+OC26,D 两组同加,both,六选一命中数,equal,OC07,合计,101,108
+OC26,D 两组同加,both,六选一命中数,equal,OC07,m,18,18
+OC26,D 两组同加,both,六选一命中数,equal,OC07,n,11,18
+OC26,D 两组同加,both,六选一命中数,equal,OC07,ŋ,18,18
+OC26,D 两组同加,both,六选一命中数,equal,OC07,p,18,18
+OC26,D 两组同加,both,六选一命中数,equal,OC07,t,18,18
+OC26,D 两组同加,both,六选一命中数,equal,OC07,k,18,18
+OC26,D 两组同加,both,六选一命中数,equal,OC17,合计,54,108
+OC26,D 两组同加,both,六选一命中数,equal,OC17,m,0,18
+OC26,D 两组同加,both,六选一命中数,equal,OC17,n,0,18
+OC26,D 两组同加,both,六选一命中数,equal,OC17,ŋ,18,18
+OC26,D 两组同加,both,六选一命中数,equal,OC17,p,18,18
+OC26,D 两组同加,both,六选一命中数,equal,OC17,t,18,18
+OC26,D 两组同加,both,六选一命中数,equal,OC17,k,0,18

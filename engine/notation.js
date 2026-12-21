@@ -1,4 +1,5 @@
-/* Historical Linguistics Lab. Explicitly opt in to each notation, never auto-guess. MIT. */
+/* Historical Linguistics Lab. Explicitly opt in to each notation, never auto-guess. */
+/* SPDX-License-Identifier: LicenseRef-MITNC-1.0 */
 (function(root){
 'use strict';
 const name=['国际音标','王力系','郑张尚芳','许思莱 OCM','白一平、沙加尔','李方桂','白一平 1992 系','许思莱后汉音','许氏混编','周法高','金理新','斯塔罗斯金·晚期上古','斯塔罗斯金·诗经韵脚'];

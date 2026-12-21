@@ -1,8 +1,9 @@
 {
   "name": "shokoutts",
-  "version": "0.5.0",
-  "description": "ShokouTTSv0.5 · 离线拟音的规则式声源与共振峰合成器",
-  "license": "MIT",
+  "version": "0.7.0",
+  "description": "SkTTS v0.7 · OC26D 离线音节模型与拟音点读制作工具",
+  "license": "SEE LICENSE IN LICENSE",
+  "spdxLicenseId": "LicenseRef-MITNC-1.0",
   "author": "ShokouP",
   "type": "commonjs",
   "main": "index.js",
@@ -10,16 +11,23 @@
     "shokoutts": "tools/render.js"
   },
   "files": [
+    "LICENSE",
+    "LICENSE-MIT.txt",
     "index.js",
     "engine/notation.js",
     "engine/voice.js",
     "tools/render.js",
     "API.md",
-    "test/*.test.js"
+    "test/*.test.js",
+    "oc26d",
+    "requirements.txt",
+    "NOTICE.md",
+    "RULES.md"
   ],
   "scripts": {
     "test": "node --test",
-    "demo": "node tools/render.js water.wav"
+    "demo": "node tools/render.js water.wav",
+    "verify:oc26d": "python -B -m oc26d --verify"
   },
   "engines": {
     "node": ">=18.17"

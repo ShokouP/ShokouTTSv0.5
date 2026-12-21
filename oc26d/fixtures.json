@@ -1,0 +1,613 @@
+{
+  "forms": {
+    "kak": [
+      "g",
+      "aa",
+      "k"
+    ],
+    "kam": [
+      "g",
+      "aa",
+      "m"
+    ],
+    "kan": [
+      "g",
+      "aa",
+      "n"
+    ],
+    "kap": [
+      "g",
+      "aa",
+      "p"
+    ],
+    "kat": [
+      "g",
+      "aa",
+      "t"
+    ],
+    "kaŋ": [
+      "g",
+      "aa",
+      "ng"
+    ],
+    "kim": [
+      "g",
+      "i",
+      "m"
+    ],
+    "kin": [
+      "g",
+      "i",
+      "n"
+    ],
+    "kip": [
+      "g",
+      "i",
+      "p"
+    ],
+    "kit": [
+      "g",
+      "i",
+      "t"
+    ],
+    "kok": [
+      "g",
+      "o",
+      "k"
+    ],
+    "kot": [
+      "g",
+      "o",
+      "t"
+    ],
+    "kuk": [
+      "g",
+      "u",
+      "k"
+    ],
+    "kun": [
+      "g",
+      "u",
+      "n"
+    ],
+    "kut": [
+      "g",
+      "u",
+      "t"
+    ],
+    "kuŋ": [
+      "g",
+      "u",
+      "ng"
+    ],
+    "lak": [
+      "l",
+      "aa",
+      "k"
+    ],
+    "lam": [
+      "l",
+      "aa",
+      "m"
+    ],
+    "lan": [
+      "l",
+      "aa",
+      "n"
+    ],
+    "lap": [
+      "l",
+      "aa",
+      "p"
+    ],
+    "laŋ": [
+      "l",
+      "aa",
+      "ng"
+    ],
+    "lik": [
+      "l",
+      "i",
+      "k"
+    ],
+    "liŋ": [
+      "l",
+      "i",
+      "ng"
+    ],
+    "lon": [
+      "l",
+      "o",
+      "n"
+    ],
+    "lot": [
+      "l",
+      "o",
+      "t"
+    ],
+    "loŋ": [
+      "l",
+      "o",
+      "ng"
+    ],
+    "luk": [
+      "l",
+      "u",
+      "k"
+    ],
+    "luŋ": [
+      "l",
+      "u",
+      "ng"
+    ],
+    "man": [
+      "m",
+      "aa",
+      "n"
+    ],
+    "maŋ": [
+      "m",
+      "aa",
+      "ng"
+    ],
+    "mik": [
+      "m",
+      "i",
+      "k"
+    ],
+    "min": [
+      "m",
+      "i",
+      "n"
+    ],
+    "mit": [
+      "m",
+      "i",
+      "t"
+    ],
+    "mon": [
+      "m",
+      "o",
+      "n"
+    ],
+    "mot": [
+      "m",
+      "o",
+      "t"
+    ],
+    "muk": [
+      "m",
+      "u",
+      "k"
+    ],
+    "mun": [
+      "m",
+      "u",
+      "n"
+    ],
+    "mut": [
+      "m",
+      "u",
+      "t"
+    ],
+    "nak": [
+      "n",
+      "aa",
+      "k"
+    ],
+    "nam": [
+      "n",
+      "aa",
+      "m"
+    ],
+    "nan": [
+      "n",
+      "aa",
+      "n"
+    ],
+    "nap": [
+      "n",
+      "aa",
+      "p"
+    ],
+    "nat": [
+      "n",
+      "aa",
+      "t"
+    ],
+    "naŋ": [
+      "n",
+      "aa",
+      "ng"
+    ],
+    "nik": [
+      "n",
+      "i",
+      "k"
+    ],
+    "nim": [
+      "n",
+      "i",
+      "m"
+    ],
+    "niŋ": [
+      "n",
+      "i",
+      "ng"
+    ],
+    "nok": [
+      "n",
+      "o",
+      "k"
+    ],
+    "non": [
+      "n",
+      "o",
+      "n"
+    ],
+    "not": [
+      "n",
+      "o",
+      "t"
+    ],
+    "noŋ": [
+      "n",
+      "o",
+      "ng"
+    ],
+    "nuk": [
+      "n",
+      "u",
+      "k"
+    ],
+    "nun": [
+      "n",
+      "u",
+      "n"
+    ],
+    "nuŋ": [
+      "n",
+      "u",
+      "ng"
+    ],
+    "pap": [
+      "b",
+      "aa",
+      "p"
+    ],
+    "pat": [
+      "b",
+      "aa",
+      "t"
+    ],
+    "paŋ": [
+      "b",
+      "aa",
+      "ng"
+    ],
+    "pik": [
+      "b",
+      "i",
+      "k"
+    ],
+    "pin": [
+      "b",
+      "i",
+      "n"
+    ],
+    "pit": [
+      "b",
+      "i",
+      "t"
+    ],
+    "pot": [
+      "b",
+      "o",
+      "t"
+    ],
+    "poŋ": [
+      "b",
+      "o",
+      "ng"
+    ],
+    "puk": [
+      "b",
+      "u",
+      "k"
+    ],
+    "pun": [
+      "b",
+      "u",
+      "n"
+    ],
+    "put": [
+      "b",
+      "u",
+      "t"
+    ],
+    "sak": [
+      "s",
+      "aa",
+      "k"
+    ],
+    "sam": [
+      "s",
+      "aa",
+      "m"
+    ],
+    "san": [
+      "s",
+      "aa",
+      "n"
+    ],
+    "saŋ": [
+      "s",
+      "aa",
+      "ng"
+    ],
+    "sik": [
+      "s",
+      "i",
+      "k"
+    ],
+    "siŋ": [
+      "s",
+      "i",
+      "ng"
+    ],
+    "sok": [
+      "s",
+      "o",
+      "k"
+    ],
+    "sot": [
+      "s",
+      "o",
+      "t"
+    ],
+    "soŋ": [
+      "s",
+      "o",
+      "ng"
+    ],
+    "suk": [
+      "s",
+      "u",
+      "k"
+    ],
+    "suŋ": [
+      "s",
+      "u",
+      "ng"
+    ],
+    "tak": [
+      "d",
+      "aa",
+      "k"
+    ],
+    "tam": [
+      "d",
+      "aa",
+      "m"
+    ],
+    "tan": [
+      "d",
+      "aa",
+      "n"
+    ],
+    "tap": [
+      "d",
+      "aa",
+      "p"
+    ],
+    "taŋ": [
+      "d",
+      "aa",
+      "ng"
+    ],
+    "tik": [
+      "d",
+      "i",
+      "k"
+    ],
+    "tip": [
+      "d",
+      "i",
+      "p"
+    ],
+    "tiŋ": [
+      "d",
+      "i",
+      "ng"
+    ],
+    "tok": [
+      "d",
+      "o",
+      "k"
+    ],
+    "ton": [
+      "d",
+      "o",
+      "n"
+    ],
+    "tot": [
+      "d",
+      "o",
+      "t"
+    ],
+    "toŋ": [
+      "d",
+      "o",
+      "ng"
+    ],
+    "tuk": [
+      "d",
+      "u",
+      "k"
+    ],
+    "tun": [
+      "d",
+      "u",
+      "n"
+    ],
+    "tut": [
+      "d",
+      "u",
+      "t"
+    ],
+    "tuŋ": [
+      "d",
+      "u",
+      "ng"
+    ],
+    "ŋam": [
+      "ng",
+      "aa",
+      "m"
+    ],
+    "ŋan": [
+      "ng",
+      "aa",
+      "n"
+    ],
+    "ŋap": [
+      "ng",
+      "aa",
+      "p"
+    ],
+    "ŋat": [
+      "ng",
+      "aa",
+      "t"
+    ],
+    "ŋit": [
+      "ng",
+      "i",
+      "t"
+    ],
+    "ŋok": [
+      "ng",
+      "o",
+      "k"
+    ],
+    "ŋon": [
+      "ng",
+      "o",
+      "n"
+    ],
+    "ŋot": [
+      "ng",
+      "o",
+      "t"
+    ],
+    "ŋoŋ": [
+      "ng",
+      "o",
+      "ng"
+    ]
+  },
+  "sha256": {
+    "baang": "2047960af438cc27db4d57de2d7b042682f4cc49e65dd3dd3a7114be90360d29",
+    "baap": "ef6d6d844b203a3a05af29e0baf548b46fe7fa238571598d6aea4c615e1e2436",
+    "baat": "a244a310e4d90b5e4fb54f7cbeffc410252901e4a41cb146a563337ccd0b8c99",
+    "bik": "d6b565e4aa53463332c723ff64a117d4eb0cdadeaa2069546f1fb8d12a45f567",
+    "bin": "82de4f8f5907cc12a05eae3c3720058455bb94f9369a395d2333d57d7a4e0b3f",
+    "bit": "c5eb3483ff071b0236693bf80c6883cc3b56b0fafb509973d69f95f870c9b481",
+    "bong": "a6d49c7c1ca81b632fbb30281d295c3b2ac83282d15532afce5b624e92c2ec2f",
+    "bot": "01ef5ea047e02b0914ee6098ff3d9e62114eeb7d2d6ca2640a812d157ab0dfb9",
+    "buk": "b8a810fb83b080dae1e8edd5f2ba8af7abcecd89fc6202ae671cec9005a7743d",
+    "bun": "8d340d5fb22b7e63fbd34b67e8f1ef2f0c514f738259c29418a017682dc786f9",
+    "but": "e34be582f0e04f406bcfd6bd67daa5f566210b9b2b98e29e4811236fbedf6613",
+    "daak": "b752455336d6150a4d3c2cd72e5000d4ebbafa17045f20bee820ea45c858d80b",
+    "daam": "d5d2cb28f60c90638c02720a31b8c75ef9447dd234a21b4275545a7b2d9e6de9",
+    "daan": "71a25a9bfea196bc94cc07d965cc73c6a011aab55bf09a84d1e931e9997b5a80",
+    "daang": "ecf0f351cbe1229c1ded3efda004906c4fa499fed8668f023f161b0d5b5d6f12",
+    "daap": "cac46508d9b7b7d623ef465f659b2903ffece09aa3b64965e1a1379f2b070a68",
+    "dik": "9a8d90eae854df1b63c2b666110c22a7a710e6aca4940db72b32f65d8f006fd0",
+    "ding": "ca297c3f8c386eb50ca9ef782b64ba1e0cfe307b6345fc4a585b242ecdb10876",
+    "dip": "33cd6ec9719c9014bbfe991a2c5a202c1e622761244740c4fa49dbdae2d2d355",
+    "dok": "73960e1aa06bab067cd39db3deb2b8a73db60107f7d3c16232304d91e89b5b14",
+    "don": "59964c76b1420e8a0a966759729b9c8f04f15fe725d89ac1dddab7ab520ed826",
+    "dong": "30a705ee698593e9241fc310bd1c76ed9626c0c2ec6eb2926bc0fed930e06000",
+    "dot": "fb62f8ea6c2e66d55cc37688775e3cc78c79040f39107ed77f6ebfc3f5d283a8",
+    "duk": "87587cf03c347432f2f67408a9bb192cdc749f2272e0f9027cb095ca38c27008",
+    "dun": "c40a7c13604e1b88c02989e0570419ba09bed52b2263e1c6d2e2966b14a58773",
+    "dung": "72149121954d96da1a9e946b2019ca37018a0115796bdf3a18a5c1781ebe059e",
+    "dut": "cf017ac7168d7e28639cdd85d58f8d65dd752bb339198e8a2faf33b761070278",
+    "gaak": "493783e5b85cee3918f373d647d5744116093a96d9630991dc39ce6208613e75",
+    "gaam": "67feb6a8c44076d1589eba2437f5f5b6c08c40fb7b4de1dd5759de55fb5aef9b",
+    "gaan": "3fb5a4ba810f75ce848e4088cd1e2cd4cba794005c8eb5fe6b04def455217207",
+    "gaang": "9adf9f121627941358edf6bfcad09f2e7a4e3697d77d74b36638b42e5b5027a2",
+    "gaap": "b120ae809dbb3cca34bbc0c7477bdee2a76763b0d3e4ff8e6c37ea0ebd288a18",
+    "gaat": "321df89b5b77c875c4c1529a36cf187b64ae5b906142f459088e69cad972721c",
+    "gim": "b8b10e340d46971519eaeb026b0041f67ecf4e70f838d7d423ee0de020880fda",
+    "gin": "50ba6137a1589c18fba655f847d031cc2be152012e0f67fe4767585eaff8b973",
+    "gip": "df50fdc7e02f60ef2a566787872c88f6398ac7a2b649fd2d1ebd077a7990cb0e",
+    "git": "fe18cc87f3fec544f65a6f96eca8ef07b82d802c6dd4bf6b928fdfc0446a880f",
+    "gok": "bd27ba81ded7d3746a356c4eefb888921f45de68a64d9118124af419e3414337",
+    "got": "eb0bc08281883b9e375149dc5f8f09af49c479460565d1f8a797d90a17d93fef",
+    "guk": "a54e3193b20c9254a4c4c2771a2066c9596fae3a938503c84300390d7c7a2387",
+    "gun": "00bb4e3d105cf4cccf548d81a849475bac52d503c3301f04cc613a0eed86a36f",
+    "gung": "1e61c5e4638dd45bb873a5e01d37b0da735cc2a54691a98cd00314af043731f5",
+    "gut": "2f3a5fcc30e2078f05895955898a12293d1134a12806767ebde45ef1f99b7085",
+    "laak": "55dd29f7edbab5a246e67c3fe34c9b216a639fdc36d8812fb826bc094403fdb3",
+    "laam": "944fd015b8dda2e90c6e5ffede255ff6b5521f551f400546fdb3f6c44f913663",
+    "laan": "7339d49959c022551d6c21b1ffdc28782e9a8c6e801c40c245c3027399a79f83",
+    "laang": "baa6da5ac5ecbdaa1676bae60da1da34fb6f1567fa31f6f46a9c8b39d996eec8",
+    "laap": "7f7df71c4dc6cad1e4165b882496cc4d221d7cef959f772f65dceecd41e9bfd6",
+    "laat": "ef93f38a9cff0d71b8d455fa4fecf1576f269535cc944d501113e6f1f9009bbf",
+    "lik": "fdb809960ce4a5fceb087de7b87318924bb64719a20453f9dd6ad13379dcc3de",
+    "ling": "ccebd7625702cd4a23e25e4c02b0c4c12996e33c1f4cc07d66d5f152966edd0a",
+    "lon": "14570dfe54dd2c0e2ef168f06aa74a94f17cfa91b45d89dee6a48cef45c51678",
+    "long": "7deaa66af30ddbc1be1815fece29c51df509b99697d0b2072fe8ca3d84c1a266",
+    "lot": "a4782864dad74d913a91f3c5c8db5a6def9d5c8194fba55fece1f198083376fd",
+    "luk": "446f3370cec4d7cca35e7168468b697d261ec88fefafaf88785219d3583d20a8",
+    "lung": "8661a1667ba8f5e90017c69947a79f818f0231ad9069eb0177a301e8d11a0381",
+    "maan": "d9c43a81a2cc4f737d75eb901bf006a6bb0f0ac9d31400a9e8a77bdc11267c9b",
+    "maang": "163c2730b02bd98063161dc90406aa76ed06fc0d4fc20f0c19d6f93a880a7f3b",
+    "mik": "f001fe2eee9cced14b03fa673ebfd4db4e21f115d6ac67564d710ca162edb191",
+    "min": "ab7d2f67d29d45c157d7b2cce59a8c212335c79b76cf9e93c994c8d061c0abba",
+    "mit": "ae8fa6727233843c0f496b0da8fb53cbac090b48c7741baf9f6b19daf377edc8",
+    "mon": "a377361acb2f1d749008917b228e300ed96e37b3ccfc6332dbe49028c01fd54a",
+    "mot": "bfa36f6564b9dbaa12de891cd1af9647878af068f03092506a424b09cbad9f84",
+    "muk": "e6a9b32b47a670806aa838d3a43bbf6047deff2a0ca6ec5d12916f85858073f2",
+    "mun": "f4e819495fbd0618a4544058adc27f6a975955bdabb44ed5345f7428428c8de4",
+    "mut": "afea09c5561e56ff8dd450f2bc731c823cedd73188db5468db13eedc68094840",
+    "naak": "26198e7b9c3c666cb29747318ed846ddf951553f3e7165144846ae82dfb43d12",
+    "naam": "b4b43d4c2520377066430c9956aa0e407e3a3669462ba047546dca9776070582",
+    "naan": "e65ffb703b66398d6a03e0e8b3e915dbeff7b310c046fb92cf198b62a134dffe",
+    "naang": "35409718f819acfd204f41832a86c5a949468fc1b21dcac5a3cc2cccbeb60bb6",
+    "naap": "bbe52f794de925edb48b93a9aa973a0b86e0e88562385caad1abdff445e695e9",
+    "naat": "313595bb56a573437acc2a2d760e2478eebf0d5276f28ca8b589abe02f101d43",
+    "ngaam": "0b46acc64f932530c0311e424a906035515a17505b3be47338438bb0c4c00f0d",
+    "ngaan": "e8ff075ff4007a65feec76e2ae2ba73e4c80547700d8780f231d45cbde4a47d4",
+    "ngaap": "f46195a1b336fcb58b9c4fc49aae055e08266d40222741af000e579e5845b0ce",
+    "ngaat": "b71a3fff5eaa859aa4b045d726735648b01edc0ebbd0f21f322f065cfdbd84f6",
+    "ngit": "246c5c0894a781ec6c0dc9a7b4ceb7730e3003e542b1e90aa0023a0aff7ecba2",
+    "ngok": "dbdeb499af65d483b4e72e7330205463a2414023d3e9b57d2f478c1af381f6f0",
+    "ngon": "c6dc25ff42faa1e1254b7c361122e4e762fb25d3ff782226802a2c6e14373103",
+    "ngong": "7b1b05d5f1bb1128bb2309e24787655481e9c980254ee139c1d55ad265d4cba2",
+    "ngot": "f7d1645fd97a894fdaa597ab0da1254726e2bc4da0b5349ead7230ac7e0bc3fc",
+    "nik": "082bfcd6951dea142db191ad41050fa1bd14f5374a9bd1207c71180502e90655",
+    "nim": "00595a418aab5d398fa1911eb605425b5f562bfd3bcb738356a87e6156648bba",
+    "ning": "1effa6bfc5680084ee4c88f9f602ba3e0adc9a9ca6bad21157d185f02a5887c8",
+    "nok": "159e4f58b10aa8885a67be7d132220702aa537a9476f98a98ef630d962405bc2",
+    "non": "75cb3b21b36f1ab97b513ca92cebac5d50a5fd387c785a16d2ff76683ab44666",
+    "nong": "9efaad731e4458ea5b5c571a52de8c4ce4a139c30f8b5752cdc8999fa50d8bf1",
+    "not": "c2f0c757c7f703c79e98beaa491ded1a4e82a57a8d1a9ece85cf16fcbbe49076",
+    "nuk": "c24e28a32fd7da7ae0e44d7a6a03e519b6afa9e0eb164e8961f878ac1b2d6e34",
+    "nun": "32b3e9b4110274ffc0098ed53aefe34a14c5e3206ba84aada17e12b8701b954b",
+    "nung": "e650167e81d9663cfbe28d5642fbf0c0aab48bf9d77b8790542c402db8b7c8e5",
+    "saak": "41b896fa4c0472d05735a44dc0eb30db951d02304ea784214c90032da7197d78",
+    "saam": "ccef9fb1285ac75aaa398581a704fd6624cad969b88750d980b5134b3dded57c",
+    "saan": "b884d53427c048a9d53b6d07a526dc46f9492bc96ef7becd93fa94fc1873f3cf",
+    "saang": "197c15a3260335511c17ff4e886c8372e9ee80da28794d5e9a6c486de67cf343",
+    "sik": "cef31c5c6aa9abe21158012a95e31b8ae6fc0098b91c0a03165040a61dfe3ab5",
+    "sing": "60aefb98543f2c6634e80a0f696a769bbcae82ecc150aba8873d27fe941f1865",
+    "sok": "ca1f0ced3b7e2d32a3227e9ae7ecdba1f18f8f53f260807a38c75f2fb24fbfeb",
+    "song": "77f989272ae73dfe75f0013a1028fc9fa7185421b4955a7021b6b25edae16399",
+    "sot": "8fd014dc2473404c8ca5b4a5d524265209007794e729af38d05dfbededdc5fd8",
+    "suk": "f54921421e50b7e737b410b2e97e98a1cc207f88a3fabbc31a65e14b20ee2af4",
+    "sung": "dce498b876ad1afa19211fc47d898e9b69eebf7f85aebdb052c650a309d47e89"
+  }
+}

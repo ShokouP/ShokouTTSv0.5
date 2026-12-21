@@ -1,0 +1,28 @@
+{
+  "version": "0.7.0",
+  "architecture": "OC26D",
+  "sample_rate": 24000,
+  "seeds": [
+    212067,
+    212081,
+    212111
+  ],
+  "level": [
+    "level-420271.safetensors",
+    "level-420277.safetensors",
+    "level-420283.safetensors"
+  ],
+  "files": {
+    "acoustic-212067.safetensors": "c556e1fb2e83ded28fb7ffccac8e38adaeb158f2ca215237cc71229c42dcaf55",
+    "adapter-212067.safetensors": "b112403eada2941646a6d677f03ad4309b990b67fd4a6a2526aa4a4682e46fb4",
+    "acoustic-212081.safetensors": "9b3ca958e4bb3c9c505718b7ce345ada07f0dd1a9107729a78c196638ef1f130",
+    "adapter-212081.safetensors": "149f01a94e2cf02faaa0c0405a9c64e823a281c1cad20e6e0bc746759b1af83f",
+    "acoustic-212111.safetensors": "f0f9d423e560632fc08323f094895dddb1922953b725cfefa55e937a8dbfbc73",
+    "adapter-212111.safetensors": "6a0f938e1534eff6cb64e58f9f9d69fb263632ee981f9e5028d605b59596624e",
+    "filter.safetensors": "13eca2f2b66f92407ae94ae2988389c95364eb8beacfa1bf6eac2c6b668c5c70",
+    "level-420271.safetensors": "7a4a75b44b194e977cf2469cbfe08cb167af073f084ad3d3105e02604e051c48",
+    "level-420277.safetensors": "6f7fba66db3d993dda218b5670c1852e56eefb43dda44bb7d84a503ee3534b80",
+    "level-420283.safetensors": "495961ec67d4742fb4dda9df9b6a99213c1ace3c3f4383f46910b2f9908bbcc0"
+  },
+  "alpha": 0.25
+}

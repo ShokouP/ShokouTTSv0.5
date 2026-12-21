@@ -53,7 +53,7 @@ test('命令行与 API 相同，拒绝意外覆盖', t => {
 test('CLI 遇到非法输入不留下半成品，允许明确选择存疑读法', t => {
   const { file, run } = inFolder(t);
   assert.match(run('--help').stdout, /--allow-marked/);
-  assert.equal(run('--version').stdout.trim(), '0.5.0');
+  assert.equal(run('--version').stdout.trim(), '0.7.0');
   for (const args of [['ka', 'ɯ/ʊ'], ['4:*C.ka'], ['8:'], ['--bad'],
     ['--pitch', 'bad'], ['--gap-ms'], ['--rate', '0'], ['--tone', '˩']]) {
     assert.equal(run(file, ...args).status, 1);

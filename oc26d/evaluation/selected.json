@@ -1,0 +1,41 @@
+{
+  "version": "0.7.0",
+  "model": "OC26D",
+  "arm": "both",
+  "parent": "OC23C",
+  "validation": {
+    "prior": 0.22139784350163408,
+    "nasal": 0.22127425070438123,
+    "stop": 0.22139327749609947,
+    "both": 0.22126459971898135
+  },
+  "choices": [
+    {
+      "seed": 212067,
+      "step": 750,
+      "score": 0.22377596373359365,
+      "updates": 1650,
+      "parameters": 314239,
+      "base": "c556e1fb2e83ded28fb7ffccac8e38adaeb158f2ca215237cc71229c42dcaf55",
+      "weight": "b112403eada2941646a6d677f03ad4309b990b67fd4a6a2526aa4a4682e46fb4"
+    },
+    {
+      "seed": 212081,
+      "step": 750,
+      "score": 0.21897687278687955,
+      "updates": 1650,
+      "parameters": 314239,
+      "base": "9b3ca958e4bb3c9c505718b7ce345ada07f0dd1a9107729a78c196638ef1f130",
+      "weight": "149f01a94e2cf02faaa0c0405a9c64e823a281c1cad20e6e0bc746759b1af83f"
+    },
+    {
+      "seed": 212111,
+      "step": 450,
+      "score": 0.2210409626364708,
+      "updates": 1650,
+      "parameters": 314239,
+      "base": "f0f9d423e560632fc08323f094895dddb1922953b725cfefa55e937a8dbfbc73",
+      "weight": "6a0f938e1534eff6cb64e58f9f9d69fb263632ee981f9e5028d605b59596624e"
+    }
+  ]
+}

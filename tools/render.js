@@ -7,7 +7,7 @@ const { version } = require('../package.json');
 
 const demo = ['1:*ɕǐwei', '2:*qʰʷljilʔ', '3:*lhuiʔ', '4:*s.turʔ'];
 const usage = [
-  'ShokouTTS ' + version,
+  'ShokouTTS ' + version + ' · 规则兼容模式。OC26D 请用 python -m oc26d。',
   'node tools/render.js [输出.wav [音系编号:拟式 ...]] [参数]',
   'node tools/render.js water.wav',
   'node tools/render.js pair.wav ka kʰa --gap-ms 300',

@@ -1,6 +1,6 @@
-# ShokouTTSv0.5 使用说明
+# SkTTS v0.7 的规则前端
 
-[返回首页](README.md) · 版本 0.5.0 · CommonJS
+[返回首页](README.md) · 兼容 v0.5.0 · CommonJS · 直接调用规则接口不会执行 OC26D
 
 ## 先区分输入和输出
 

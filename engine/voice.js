@@ -1,6 +1,7 @@
 /* A small source–filter speech synthesizer, written for comparative listening.
    All timing is in milliseconds. Frequency targets are illustrative, not surviving data.
-   MIT. No network, audio samples, platform TTS, third-party DSP or model weights. */
+   No network, audio samples, platform TTS, third-party DSP or model weights. */
+/* SPDX-License-Identifier: LicenseRef-MITNC-1.0 */
 (function(root){
 'use strict';
 const FS=24000, PI=Math.PI, tau=2*PI;
@@ -142,6 +143,7 @@ function render(plan,opts={}){
  let seed=(opts.seed|0)||1572535;
  function random(){seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return ((seed>>>0)/2147483648-1)}
  let wave=new Float32Array(count),amp=new Float32Array(count),noisy=new Float32Array(count);
+ const pitchMs=new Float32Array(Math.ceil(count/24));
  const base=cap(+opts.pitch||119,80,208),size=cap(+opts.scale||1,.89,1.19);
  const mem1=new Float64Array(5),mem2=new Float64Array(5),cc=new Float64Array(5),rr=new Float64Array(5),gg=new Float64Array(5);
  let s1=0,s2=0,z1=0,z2=0,phase=.87,delta=.004,pulse=1,noisePrior=0,lp=0,prior=0;
@@ -177,6 +179,7 @@ function render(plan,opts={}){
   const drift=1.015+.114*Math.sin(PI*(p+.043))-.225*p*p+.012*Math.sin(26.4*p);
   const contour=plan.tone==='˧˥'?.991+.35*smooth(phon):plan.tone==='˥˩'?1.314-.535*smooth(phon):plan.tone==='˧'?1.03+.026*Math.sin(4*p):drift;
   const pitch=base*(contour-.23*constrict);
+  pitchMs[pos/24]=vl*env>.085?pitch:0;
   const fv=[f[0],f[1],f[2],3490+f[2]*.083,4610+f[1]*.064];
   const bw=seg.nasal?[83,270,284,335,455]:[58+f[0]*.032,94,148,229,310];
   for(let j=0;j<5;j++){
@@ -230,7 +233,7 @@ function render(plan,opts={}){
  for(let i=0;i<count;i++){
    let lp=.86*wave[i]+.14*last;last=lp;wave[i]=lp;
  }
- return {samples:wave,sampleRate:FS,spans:score.spans,seconds:count/FS};
+ return {samples:wave,sampleRate:FS,spans:score.spans,seconds:count/FS,pitchMs};
 }
 root.HZVoice={render,makeScore,sampleRate:FS};
 })(typeof globalThis==='object'?globalThis:this);
