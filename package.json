@@ -1,7 +1,7 @@
 {
   "name": "shokoutts",
-  "version": "0.7.0",
-  "description": "SkTTS v0.7 · OC26D 离线音节模型与拟音点读制作工具",
+  "version": "1.0.0-beta",
+  "description": "古汉语拟音合成与点读 · SkTTS 1.0 Beta · 9 套读音方案、300 音复现、男女双声与五言诗连读 · 离线推理 / Historical Chinese speech synthesis",
   "license": "SEE LICENSE IN LICENSE",
   "spdxLicenseId": "LicenseRef-MITNC-1.0",
   "author": "ShokouP",
@@ -22,7 +22,9 @@
     "oc26d",
     "requirements.txt",
     "NOTICE.md",
-    "RULES.md"
+    "RULES.md",
+    "OC26D.md",
+    "sktts"
   ],
   "scripts": {
     "test": "node --test",

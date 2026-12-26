@@ -1,0 +1,10 @@
+{
+  "params": 966980,
+  "train": 1339,
+  "dev": 242,
+  "step": 1680,
+  "steps": 3660,
+  "init": 2.0242002,
+  "best": 0.8653948,
+  "checksum": "7d7196640db207bdac4c75abeae5a8d5d77170e8b1860539d7ee05552889aa41"
+}

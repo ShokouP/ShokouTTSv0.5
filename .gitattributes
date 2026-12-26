@@ -1,3 +1,7 @@
 * text=auto eol=lf
 engine/*.js -text diff
 *.safetensors binary
+*.wav binary
+*.npz binary
+sktts/data/*.json -text diff
+sktts/checks/*.json -text diff

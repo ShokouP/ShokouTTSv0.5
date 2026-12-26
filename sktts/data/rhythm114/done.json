@@ -1,0 +1,26 @@
+{
+  "params": 606782,
+  "train": 3219,
+  "dev": 772,
+  "trainFiles": 1261,
+  "devFiles": 247,
+  "step": 2920,
+  "steps": 2960,
+  "init": 1.291538,
+  "best": 0.3058929,
+  "selected": {
+    "score": 0.3058929,
+    "pitch": 0.2876784,
+    "energy": 0.2265615,
+    "gap": 0.3539115,
+    "mean": 0.132707,
+    "male": 0.3233193,
+    "female": 0.2879162
+  },
+  "sec": 37.39,
+  "checksum": "72d9bf7d4a94a88c93256d0f7f2884811f69ba2f5f07298654840d6e2b101896",
+  "source": [
+    "bd0354492c22278289425318076591a45323243c213db24772d8b6ef9734daf6",
+    "6b6f5d3eceba62793e5d23408b8902bbbb422bfd92cba8d3fd8d57f7b248830a"
+  ]
+}

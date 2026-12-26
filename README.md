@@ -1,50 +1,46 @@
-# SkTTS v0.7 · OC26D
+# SkTTS 1.0 Beta　古汉语拟音合成
 
-**离线制作拟音点读。** 输入有明确分析的单个音节，得到 24 kHz、16 位单声道 WAV。汉藏语言对照大全 [v1.2.0](https://github.com/ShokouP/historical-linguistics-lab/releases/tag/v1.2.0) 在制作时使用这套工具，阅读器里只有预先生成的音频。仓库地址为兼容旧链接仍保留原名 ShokouTTSv0.5。
+同一个「東」在上古和中古怎样读？「清」的字头怎样从摩擦过渡到送气？这个版本提供 300 个有构拟依据的读音和三首五言诗，能逐字听，也能按句比较两种节奏。输出为 24 kHz、16 位单声道 WAV。素材准备好后，推理在本机完成，无需云端语音服务或密钥。
 
-[下载 v0.7.0 代码与权重](https://github.com/ShokouP/ShokouTTSv0.5/releases/download/v0.7.0/SkTTS-0.7.0-OC26D.zip)　·　[四尾对读](https://github.com/ShokouP/ShokouTTSv0.5/releases/download/v0.7.0/SkTTS-0.7.0-four.wav)　·　[模型与来源](oc26d/SOURCES.md)　·　[开发曲线数据](oc26d/evaluation/training.csv)
+[古诗点读页下载](https://github.com/ShokouP/ShokouTTSv0.5/releases/download/v1.0.0-beta/SkTTS-1.0.0-beta-poems.html)　·　[300 音点读页下载](https://github.com/ShokouP/ShokouTTSv0.5/releases/download/v1.0.0-beta/SkTTS-1.0.0-beta-300.html)　·　[代码与控制权重](https://github.com/ShokouP/ShokouTTSv0.5/releases/download/v1.0.0-beta/SkTTS-1.0.0-beta.zip)　·　[Hugging Face](https://huggingface.co/Shokou1/sktts1.0beta)　·　[评测与局限](sktts/EVALUATION.md)　·　[来源与许可](sktts/SOURCES.md)
 
-## 先听一个音节
+下载两份 HTML 放在同一目录，在浏览器中打开即可互相切换。300 音页比较本项目的 R110 原 GPU 样本与旧版，古诗页提供两种连读和逐字对照。点击诗句旁的三角可以试听整句，点击单字可查看反切、拟音和教学调值。切换男声、女声或节奏会留在同一句。页面中已经放入全部示例音频。
 
-将完整发行包解压到本地。建议使用独立 Python 环境，见 [依赖版本](requirements.txt)。单个基准读式只需 PyTorch、NumPy、SciPy 和 safetensors。含规则前端的混合合成另需 Node.js 18.17+ 和 PyWORLD。装好依赖后无需网络、语音服务、密钥或真人参考录音。
+|五言诗|男声|女声|建议听辨|
+|---|---|---|---|
+|王之涣《登鹳雀楼》|[听男声](sktts/samples/tower-male.wav)|[听女声](sktts/samples/tower-female.wav)|「入海」中 /p/ 的收束与下一个声母的气流|
+|孟浩然《春晓》|[听男声](sktts/samples/spring-male.wav)|[听女声](sktts/samples/spring-female.wav)|二三节奏和句末的收音|
+|柳宗元《江雪》|[听男声](sktts/samples/snow-male.wav)|[听女声](sktts/samples/snow-female.wav)|「绝、灭、雪」三个入声韵脚|
+
+## 快速复现
+
+推荐使用独立的 Python 3.10 环境。下列命令在仓库或独立发行包的根目录执行。首次准备需要联网下载另行许可的声学底座和必要模块，程序按固定版本及 SHA-256 核对。已有文件摘要不符时会停止。
 
 ~~~sh
+cd sktts
 python -m pip install -r requirements.txt
-python -m oc26d --list
-python -m oc26d --form naŋ --output naang.wav
-python -m oc26d --form nat --output naat.wav
-python -m oc26d --ipa stujʔ --output water.wav
+python prepare.py
+python render.py --ids 97 98 99 100 --save output-tones
+python poetry.py --poem snow --voice female --timing both --save output-snow
 ~~~
 
-四尾对读依次为 *nan、*naŋ、*nat、*nak。字母 ŋ 表示舌根鼻音。程序只写入新文件。输入不含星号。Windows 终端如不能显示 IPA，请在命令前启用 UTF-8。
+进入 `output-tones` 听「東、董、凍、啄」。进入 `output-snow/snow/female` 听 `classic.wav` 和 `aligned.wav`，同名 JSON 列出了每句及每字的计划边界。每轮请使用新目录。
 
-## 三种生成方式
+## 能做什么
 
-|入口或标记|处理|适用范围|
-|---|---|---|
-|--form 或 D|OC23C 单音节模型、OC26D 韵尾校正、OC13 声码器及电平校准|[101 种已核对的简式](oc26d/fixtures.json)，对应 PBOC 376 条记录。范围外的 --form 会报告不支持|
-|--ipa 或 A|由规则确定音段顺序、时长及基频，使用 OC26D 的韵尾频谱调整部分元音末端，再用神经声码器重合成|有相应韵核、鼻尾或塞尾，且训练支持满足条件的拟式|
-|--ipa 或 R|规则确定发音，WORLD 提取参数，OC13 神经声码器与规则波形按清浊平滑混合|其余可解析的拟式，包括部分复辅音、无辅音韵尾和喉塞尾|
+- 单音面板共 300 种读式，涉及 239 个字、9 套方案。男、女声各占 150 条。同一读音没有成对录齐两种声音。上古与中古分别保留各自的标记规则。
+- 五言整句使用潘悟云切韵音系。三首诗都有男、女声，支持输入同一格式、已校音的四句五言谱。暂未提供任意汉字自动选读、文言分词或长文朗读。
+- R110 是默认单音模型，R116 用于诗句的央元音处理。声学主干采用冻结的 [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M)。本项目训练了起音、韵尾、音质和节奏控制层。男、女声使用固定的合成声线组合，共用主干。
+- 这是研究候选版。170 个标调样本的音高验收只检查预设走势。-t、-ŋ、塞擦音和部分央元音仍可能失真。古代实际调值、个别字的音义取舍和朗读韵律都存在不确定性。
 
---ipa 接受 [0 号 IPA 子集](API.md)。与基准读式精确相符时也可进入 D。无法确定、省略或有错误的普通输入会被拒绝。带专门注记的点读批处理由[制作脚本](https://github.com/ShokouP/historical-linguistics-lab/tree/v1.2.0/tools/replay)另行处理。保留 [Node.js 规则兼容入口](RULES.md)，单独调用它只执行规则合成。
+[推理参数与自定义五言谱](sktts/README.md)　·　[训练曲线 CSV](sktts/evaluation/loss.csv)　·　[测量说明](sktts/EVALUATION.md)
 
-## 已知局限
+## 既有接口
 
-- *a* 等核的映射借用现代材料。试验采用现代粤语三种载调条件的中位预测，统一基频曲线只用于对听。示意音无法证明古代实际发音。
-- 选择 D 的依据是预设开发综合误差。固定 n、l 起首组内的四尾平均声学误差从 A 的 0.224347 降到 D 的 0.224208，约 0.062%。在自由时长的 108 个控制条件中，OC07 对 -n 的命中从 18/18 降至 15/18，三次误判为 -k。OC17 在两组均为 0/18。均未进行真人听感验证。数值只涉及 OC26D 基准实验，不外推到所有混合拟音。
-- 版本号标记实现与交付范围。已知有合成音色、时长和塞尾释放近似。回查异读时应优先看原表、附标及图例。
+仓库地址保留 ShokouTTSv0.5，方便沿用已有链接。原 OC26D、规则合成、Node.js API 与命令行保持兼容。1.0 Beta 使用独立的 Python 入口，原有点读应用不会因本次发布自动替换音频。
 
-## 复核
-
-~~~sh
-python -m oc26d --verify
-node --test
-~~~
-
-第一条命令先核对 [10 份权重](oc26d/manifest.json)，再生成 101 种拟式与 1 条额外控制音，逐一比较 WAV 的 SHA-256。第二条测试规则前端、参数范围和历史样例。参考环境为 Windows x64、Python 3.10.20、PyTorch 2.12.1+cu130 的 CPU 路径、NumPy 2.2.6、SciPy 1.15.3、safetensors 0.5.2、PyWORLD 0.3.5、Node 24.20.0。其他硬件和数值库上的末位舍入可能不同。
-
-本仓库提供推理代码、校验例及匿名汇总，训练缓存和各库原始录音未随包分发。历史 v0.5.0 和研究分支仍可分别检出。
+[0.7 使用说明](OC26D.md)　·　[Node.js API](API.md)　·　[OC26D 资料与权重](oc26d/SOURCES.md)　·　[历史发行版](https://github.com/ShokouP/ShokouTTSv0.5/releases/tag/v0.7.0)
 
 ## 许可
 
-一安（ShokouP）有权授权的原创部分采用 [MIT + NO CLAUDE License 1.0](LICENSE)（LicenseRef-MITNC-1.0）。这是自定义源码可见许可，第 2 节排除 Anthropic, PBC 及条款所列主体，不属于 OSI 开源许可。复制与分发请保留适用的版权、许可声明及第 2 节。历史 [MIT 授权](LICENSE-MIT.txt)、第三方代码、语料、转写与数据各保留原声明。参见 [NOTICE](NOTICE.md) 和[来源与处理](oc26d/SOURCES.md)。
+© 2026 一安（ShokouP）。自有部分采用 [MITNC-1.0](LICENSE)（`LicenseRef-MITNC-1.0`），含使用者限制，不符合 OSI 的开源定义。请保留完整许可和上游署名。声学主干、数据及其他第三方材料分别遵循原许可，详见 [NOTICE](NOTICE.md) 和[来源表](sktts/SOURCES.md)。

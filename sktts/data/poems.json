@@ -1,0 +1,3173 @@
+{
+  "tower": {
+    "info": {
+      "slug": "tower",
+      "title": "登鸛雀樓",
+      "author": "王之渙",
+      "source": "https://zh.wikisource.org/zh/%E5%85%A8%E5%94%90%E8%A9%A9/%E5%8D%B7253",
+      "lines": [
+        "白日依山盡",
+        "黃河入海流",
+        "欲窮千里目",
+        "更上一層樓"
+      ],
+      "fan": {
+        "盡": "慈忍",
+        "更": "古孟",
+        "上": "時掌"
+      },
+      "scheme": "m2",
+      "notes": [
+        "「盡」取终了之义，用慈忍切。",
+        "「更」表再进一层，取去声古孟切。",
+        "「上」在这里作动词，按登、升义取时掌切，上声。",
+        "「流」属尤韵，「樓」属侯韵。保留本表的 /liu/ 和 /lu/，不强行读成同一个元音。"
+      ]
+    },
+    "rows": [
+      {
+        "number": 1,
+        "char": "白",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "並二庚入",
+        "fan": "傍陌",
+        "raw": "bᵚæk꜊",
+        "ipa": "bɰæk",
+        "category": "入",
+        "basis": "pan",
+        "tone": "3",
+        "id": "c2bee5ed088ca349e066",
+        "coda": "k",
+        "plan": {
+          "sys": 0,
+          "raw": "bɰæk",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [
+            "ᴇ、ᵚ、ᶤ 分别用 [ɛ]、[ɰ]、短 [ɨ] 近似。"
+          ],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "bɰæk",
+          "parts": [
+            {
+              "c": "b",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "ɰ",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "æ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "k",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 2
+        }
+      },
+      {
+        "number": 2,
+        "char": "日",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "日開三真入",
+        "fan": "人質",
+        "raw": "ȵit꜊",
+        "ipa": "ɲit",
+        "category": "入",
+        "basis": "pan",
+        "tone": "3",
+        "id": "c7eb569c5149d3b7a35f",
+        "coda": "t",
+        "plan": {
+          "sys": 0,
+          "raw": "ȵit",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [
+            "舌面音 ȶ、ȡ、ȵ 分别以 [c ɟ ɲ] 近似。"
+          ],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "ɲit",
+          "parts": [
+            {
+              "c": "ɲ",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "t",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 3,
+        "char": "依",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "影開三C微平",
+        "fan": "於希",
+        "raw": "ʔiɤi˧",
+        "ipa": "ʔiɤi",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "8337f289bf3d2305c76d",
+        "coda": "∅",
+        "plan": {
+          "sys": 0,
+          "raw": "ʔiɤi",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "ʔiɤi",
+          "parts": [
+            {
+              "c": "ʔ",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ɤ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 4,
+        "char": "山",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "生開二山平",
+        "fan": "所閒",
+        "raw": "ʂᵚɛn˧",
+        "ipa": "ʂɰɛn",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "1575ee3a2d65faf41af0",
+        "coda": "n",
+        "plan": {
+          "sys": 0,
+          "raw": "ʂɰɛn",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [
+            "ᴇ、ᵚ、ᶤ 分别用 [ɛ]、[ɰ]、短 [ɨ] 近似。"
+          ],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "ʂɰɛn",
+          "parts": [
+            {
+              "c": "ʂ",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "ɰ",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "ɛ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "n",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 2
+        }
+      },
+      {
+        "number": 5,
+        "char": "盡",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "從開三真上",
+        "fan": "慈忍",
+        "raw": "dzin˧˥",
+        "ipa": "dzin",
+        "category": "上",
+        "basis": "pan",
+        "tone": "35",
+        "id": "6d454fc25e5e5e35b713",
+        "coda": "n",
+        "plan": {
+          "sys": 7,
+          "raw": "*dzinᴮ",
+          "ok": true,
+          "label": "许思莱后汉音",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "dzin",
+          "parts": [
+            {
+              "c": "d",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "z",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "n",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 2
+        }
+      },
+      {
+        "number": 6,
+        "char": "黃",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "匣合一唐平",
+        "fan": "胡光",
+        "raw": "ɦʷɑŋ˧",
+        "ipa": "ɦʷɑŋ",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "23e76be754d4f6adf45f",
+        "coda": "ŋ",
+        "plan": {
+          "sys": 0,
+          "raw": "ɦʷɑŋ",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "ɦʷɑŋ",
+          "parts": [
+            {
+              "c": "ɦ",
+              "mods": "ʷ",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "ɑ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ŋ",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 7,
+        "char": "河",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "匣開一歌平",
+        "fan": "胡歌",
+        "raw": "ɦɑ˧",
+        "ipa": "ɦɑ",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "83673563cc0b93f2ef44",
+        "coda": "∅",
+        "plan": {
+          "sys": 0,
+          "raw": "ɦɑ",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "ɦɑ",
+          "parts": [
+            {
+              "c": "ɦ",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "ɑ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 8,
+        "char": "入",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "日開三侵入",
+        "fan": "人執",
+        "raw": "ȵip꜊",
+        "ipa": "ɲip",
+        "category": "入",
+        "basis": "pan",
+        "tone": "3",
+        "id": "09633ef1828cc01ba9b9",
+        "coda": "p",
+        "plan": {
+          "sys": 0,
+          "raw": "ȵip",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [
+            "舌面音 ȶ、ȡ、ȵ 分别以 [c ɟ ɲ] 近似。"
+          ],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "ɲip",
+          "parts": [
+            {
+              "c": "ɲ",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "p",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 9,
+        "char": "海",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "曉開一咍上",
+        "fan": "呼改",
+        "raw": "həi˧˥",
+        "ipa": "həi",
+        "category": "上",
+        "basis": "pan",
+        "tone": "35",
+        "id": "6969cb6f0f85e6e35655",
+        "coda": "∅",
+        "plan": {
+          "sys": 0,
+          "raw": "həi",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "həi",
+          "parts": [
+            {
+              "c": "h",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "ə",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 10,
+        "char": "流",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "來三尤平",
+        "fan": "力求",
+        "raw": "liu˧",
+        "ipa": "liu",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "44245185a01441ccd0f5",
+        "coda": "∅",
+        "plan": {
+          "sys": 0,
+          "raw": "liu",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "liu",
+          "parts": [
+            {
+              "c": "l",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "u",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 11,
+        "char": "欲",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "以三鍾入",
+        "fan": "余蜀",
+        "raw": "jiʊk꜊",
+        "ipa": "jiʊk",
+        "category": "入",
+        "basis": "pan",
+        "tone": "3",
+        "id": "1da07b602dbe0de930e7",
+        "coda": "k",
+        "plan": {
+          "sys": 0,
+          "raw": "jiʊk",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "jiʊk",
+          "parts": [
+            {
+              "c": "j",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ʊ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "k",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 12,
+        "char": "窮",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "羣三C東平",
+        "fan": "渠弓",
+        "raw": "ɡiuŋ˧",
+        "ipa": "ɡiuŋ",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "efcd81c288dd7e3117dd",
+        "coda": "ŋ",
+        "plan": {
+          "sys": 0,
+          "raw": "ɡiuŋ",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "ɡiuŋ",
+          "parts": [
+            {
+              "c": "g",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "u",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ŋ",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 13,
+        "char": "千",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "清開四先平",
+        "fan": "蒼先",
+        "raw": "tsʰen˧",
+        "ipa": "tsʰen",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "5bd85753bb3c7b020572",
+        "coda": "n",
+        "plan": {
+          "sys": 0,
+          "raw": "tsʰen",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "tsʰen",
+          "parts": [
+            {
+              "c": "t",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "s",
+              "mods": "ʰ",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "e",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "n",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 2
+        }
+      },
+      {
+        "number": 14,
+        "char": "里",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "來開三之上",
+        "fan": "良士",
+        "raw": "lɨ˧˥",
+        "ipa": "lɨ",
+        "category": "上",
+        "basis": "pan",
+        "tone": "35",
+        "id": "7227ded2c137f0e75946",
+        "coda": "∅",
+        "plan": {
+          "sys": 7,
+          "raw": "*lɨᴮ",
+          "ok": true,
+          "label": "许思莱后汉音",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "lɨ",
+          "parts": [
+            {
+              "c": "l",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "ɨ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 15,
+        "char": "目",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "明三C東入",
+        "fan": "莫六",
+        "raw": "miuk꜊",
+        "ipa": "miuk",
+        "category": "入",
+        "basis": "pan",
+        "tone": "3",
+        "id": "a5dd309ee523797aa9ed",
+        "coda": "k",
+        "plan": {
+          "sys": 0,
+          "raw": "miuk",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "miuk",
+          "parts": [
+            {
+              "c": "m",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "u",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "k",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 16,
+        "char": "更",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "見開二庚去",
+        "fan": "古孟",
+        "raw": "kᵚæŋ˥˩",
+        "ipa": "kɰæŋ",
+        "category": "去",
+        "basis": "pan",
+        "tone": "51",
+        "id": "77a3eaf7fd61a6effffc",
+        "coda": "ŋ",
+        "plan": {
+          "sys": 0,
+          "raw": "kɰæŋ",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [
+            "ᴇ、ᵚ、ᶤ 分别用 [ɛ]、[ɰ]、短 [ɨ] 近似。"
+          ],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "kɰæŋ",
+          "parts": [
+            {
+              "c": "k",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "ɰ",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "æ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ŋ",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 2
+        }
+      },
+      {
+        "number": 17,
+        "char": "上",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "常開三陽上",
+        "fan": "時掌",
+        "raw": "dʑiaŋ˧˥",
+        "ipa": "dʑiaŋ",
+        "category": "上",
+        "basis": "pan",
+        "tone": "35",
+        "id": "a5d4c02e24b543f0e0f9",
+        "coda": "ŋ",
+        "plan": {
+          "sys": 0,
+          "raw": "dʑiaŋ",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "dʑiaŋ",
+          "parts": [
+            {
+              "c": "d",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "ʑ",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "a",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ŋ",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 2
+        }
+      },
+      {
+        "number": 18,
+        "char": "一",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "影開三A真入",
+        "fan": "於悉",
+        "raw": "ʔit꜊",
+        "ipa": "ʔit",
+        "category": "入",
+        "basis": "pan",
+        "tone": "3",
+        "id": "c20aa35081b2147cf636",
+        "coda": "t",
+        "plan": {
+          "sys": 0,
+          "raw": "ʔit",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "ʔit",
+          "parts": [
+            {
+              "c": "ʔ",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "t",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 19,
+        "char": "層",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "從開一登平",
+        "fan": "昨棱",
+        "raw": "dzəŋ˧",
+        "ipa": "dzəŋ",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "9e2a691b6fdd5e48d651",
+        "coda": "ŋ",
+        "plan": {
+          "sys": 0,
+          "raw": "dzəŋ",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "dzəŋ",
+          "parts": [
+            {
+              "c": "d",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "z",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "ə",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ŋ",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 2
+        }
+      },
+      {
+        "number": 20,
+        "char": "樓",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "來一侯平",
+        "fan": "落侯",
+        "raw": "lu˧",
+        "ipa": "lu",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "ae4e6d34bd4f243e1b95",
+        "coda": "∅",
+        "plan": {
+          "sys": 0,
+          "raw": "lu",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "lu",
+          "parts": [
+            {
+              "c": "l",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "u",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 1
+        }
+      }
+    ]
+  },
+  "spring": {
+    "info": {
+      "slug": "spring",
+      "title": "春曉",
+      "author": "孟浩然",
+      "source": "https://zh.wikisource.org/zh/%E6%98%A5%E6%9B%89_%28%E5%AD%9F%E6%B5%A9%E7%84%B6%29",
+      "lines": [
+        "春眠不覺曉",
+        "處處聞啼鳥",
+        "夜來風雨聲",
+        "花落知多少"
+      ],
+      "scheme": "m2",
+      "fan": {
+        "不": "分勿",
+        "覺": "古岳",
+        "處": "昌據",
+        "聞": "無分",
+        "風": "方戎",
+        "雨": "王矩",
+        "少": "書沼"
+      },
+      "notes": [
+        "「不覺」用分勿、古岳两切，两个字都读入声。「覺」表示察觉。",
+        "「處處」指各处，按处所义取去声。「聞」指听见，取平声。",
+        "「風雨」取名词读法，分别选平声和上声。",
+        "「少」指数量，取书沼切，上声。"
+      ]
+    },
+    "rows": [
+      {
+        "number": 1,
+        "char": "春",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "昌合三真平",
+        "fan": "昌脣",
+        "raw": "tɕʰʷin˧",
+        "ipa": "tɕʰʷin",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "40a6477d8d9373846a26",
+        "coda": "n",
+        "plan": {
+          "sys": 0,
+          "raw": "tɕʰʷin",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "tɕʰʷin",
+          "parts": [
+            {
+              "c": "t",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "ɕ",
+              "mods": "ʰʷ",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "n",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 2
+        }
+      },
+      {
+        "number": 2,
+        "char": "眠",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "明四先平",
+        "fan": "莫賢",
+        "raw": "men˧",
+        "ipa": "men",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "95c011358ca627716b85",
+        "coda": "n",
+        "plan": {
+          "sys": 0,
+          "raw": "men",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "men",
+          "parts": [
+            {
+              "c": "m",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "e",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "n",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 3,
+        "char": "不",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "幫三C文入",
+        "fan": "分勿",
+        "raw": "piut꜊",
+        "ipa": "piut",
+        "category": "入",
+        "basis": "pan",
+        "tone": "3",
+        "id": "a59fe5496c1e8f932aca",
+        "coda": "t",
+        "plan": {
+          "sys": 0,
+          "raw": "piut",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "piut",
+          "parts": [
+            {
+              "c": "p",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "u",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "t",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 4,
+        "char": "覺",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "見二江入",
+        "fan": "古岳",
+        "raw": "kᵚɔk꜊",
+        "ipa": "kɰɔk",
+        "category": "入",
+        "basis": "pan",
+        "tone": "3",
+        "id": "b4cb254a37d895aa5839",
+        "coda": "k",
+        "plan": {
+          "sys": 0,
+          "raw": "kɰɔk",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [
+            "ᴇ、ᵚ、ᶤ 分别用 [ɛ]、[ɰ]、短 [ɨ] 近似。"
+          ],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "kɰɔk",
+          "parts": [
+            {
+              "c": "k",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "ɰ",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "ɔ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "k",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 2
+        }
+      },
+      {
+        "number": 5,
+        "char": "曉",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "曉開四蕭上",
+        "fan": "馨皛",
+        "raw": "heu˧˥",
+        "ipa": "heu",
+        "category": "上",
+        "basis": "pan",
+        "tone": "35",
+        "id": "823bcbe5bab5b40a3231",
+        "coda": "∅",
+        "plan": {
+          "sys": 7,
+          "raw": "*heuᴮ",
+          "ok": true,
+          "label": "许思莱后汉音",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "heu",
+          "parts": [
+            {
+              "c": "h",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "e",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "u",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 6,
+        "char": "處",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "昌開三魚去",
+        "fan": "昌據",
+        "raw": "tɕʰiɤ˥˩",
+        "ipa": "tɕʰiɤ",
+        "category": "去",
+        "basis": "pan",
+        "tone": "51",
+        "id": "e184c1b087ca21e6595b",
+        "coda": "∅",
+        "plan": {
+          "sys": 0,
+          "raw": "tɕʰiɤ",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "tɕʰiɤ",
+          "parts": [
+            {
+              "c": "t",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "ɕ",
+              "mods": "ʰ",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ɤ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 2
+        }
+      },
+      {
+        "number": 7,
+        "char": "處",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "昌開三魚去",
+        "fan": "昌據",
+        "raw": "tɕʰiɤ˥˩",
+        "ipa": "tɕʰiɤ",
+        "category": "去",
+        "basis": "pan",
+        "tone": "51",
+        "id": "e184c1b087ca21e6595b",
+        "coda": "∅",
+        "plan": {
+          "sys": 0,
+          "raw": "tɕʰiɤ",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "tɕʰiɤ",
+          "parts": [
+            {
+              "c": "t",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "ɕ",
+              "mods": "ʰ",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ɤ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 2
+        }
+      },
+      {
+        "number": 8,
+        "char": "聞",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "明三C文平",
+        "fan": "無分",
+        "raw": "miun˧",
+        "ipa": "miun",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "403d8e576cab81383ff0",
+        "coda": "n",
+        "plan": {
+          "sys": 0,
+          "raw": "miun",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "miun",
+          "parts": [
+            {
+              "c": "m",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "u",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "n",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 9,
+        "char": "啼",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "定開四齊平",
+        "fan": "杜奚",
+        "raw": "dei˧",
+        "ipa": "dei",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "849aa51214cc8fc0b95e",
+        "coda": "∅",
+        "plan": {
+          "sys": 0,
+          "raw": "dei",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "dei",
+          "parts": [
+            {
+              "c": "d",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "e",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 10,
+        "char": "鳥",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "端開四蕭上",
+        "fan": "都了",
+        "raw": "teu˧˥",
+        "ipa": "teu",
+        "category": "上",
+        "basis": "pan",
+        "tone": "35",
+        "id": "951f3a23e70eb156a188",
+        "coda": "∅",
+        "plan": {
+          "sys": 7,
+          "raw": "*teuᴮ",
+          "ok": true,
+          "label": "许思莱后汉音",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "teu",
+          "parts": [
+            {
+              "c": "t",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "e",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "u",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 11,
+        "char": "夜",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "以開三麻去",
+        "fan": "羊謝",
+        "raw": "jiæ˥˩",
+        "ipa": "jiæ",
+        "category": "去",
+        "basis": "pan",
+        "tone": "51",
+        "id": "630f6d1caada949d9c2a",
+        "coda": "∅",
+        "plan": {
+          "sys": 0,
+          "raw": "jiæ",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "jiæ",
+          "parts": [
+            {
+              "c": "j",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "æ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 12,
+        "char": "來",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "來開一咍平",
+        "fan": "落哀",
+        "raw": "ləi˧",
+        "ipa": "ləi",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "81d92a6e43a8f6e7ab59",
+        "coda": "∅",
+        "plan": {
+          "sys": 0,
+          "raw": "ləi",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "ləi",
+          "parts": [
+            {
+              "c": "l",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "ə",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 13,
+        "char": "風",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "幫三C東平",
+        "fan": "方戎",
+        "raw": "piuŋ˧",
+        "ipa": "piuŋ",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "a21050d7f3dfde15b964",
+        "coda": "ŋ",
+        "plan": {
+          "sys": 0,
+          "raw": "piuŋ",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "piuŋ",
+          "parts": [
+            {
+              "c": "p",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "u",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ŋ",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 14,
+        "char": "雨",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "云合三C虞上",
+        "fan": "王矩",
+        "raw": "ɦᶤiʊ˧˥",
+        "ipa": "ɦɨiʊ",
+        "category": "上",
+        "basis": "pan",
+        "tone": "35",
+        "id": "5ca29d63158090078aeb",
+        "coda": "∅",
+        "plan": {
+          "sys": 0,
+          "raw": "ɦɨiʊ",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [
+            "ᴇ、ᵚ、ᶤ 分别用 [ɛ]、[ɰ]、短 [ɨ] 近似。"
+          ],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "ɦɨiʊ",
+          "parts": [
+            {
+              "c": "ɦ",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "ɨ",
+              "mods": "",
+              "v": true,
+              "sep": false,
+              "weak": true
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ʊ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 15,
+        "char": "聲",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "書開三清平",
+        "fan": "書盈",
+        "raw": "ɕiᴇŋ˧",
+        "ipa": "ɕiɛŋ",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "129367bfd743a3726da4",
+        "coda": "ŋ",
+        "plan": {
+          "sys": 0,
+          "raw": "ɕiɛŋ",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [
+            "ᴇ、ᵚ、ᶤ 分别用 [ɛ]、[ɰ]、短 [ɨ] 近似。"
+          ],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "ɕiɛŋ",
+          "parts": [
+            {
+              "c": "ɕ",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ɛ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ŋ",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 16,
+        "char": "花",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "曉合二麻平",
+        "fan": "呼瓜",
+        "raw": "hʷᵚæ˧",
+        "ipa": "hʷɰæ",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "3b04de0f67d35f8d3894",
+        "coda": "∅",
+        "plan": {
+          "sys": 0,
+          "raw": "hʷɰæ",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [
+            "ᴇ、ᵚ、ᶤ 分别用 [ɛ]、[ɰ]、短 [ɨ] 近似。"
+          ],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "hʷɰæ",
+          "parts": [
+            {
+              "c": "h",
+              "mods": "ʷ",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "ɰ",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "æ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 2
+        }
+      },
+      {
+        "number": 17,
+        "char": "落",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "來開一唐入",
+        "fan": "盧各",
+        "raw": "lɑk꜊",
+        "ipa": "lɑk",
+        "category": "入",
+        "basis": "pan",
+        "tone": "3",
+        "id": "f0cbc37ffae0b043fc32",
+        "coda": "k",
+        "plan": {
+          "sys": 0,
+          "raw": "lɑk",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "lɑk",
+          "parts": [
+            {
+              "c": "l",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "ɑ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "k",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 18,
+        "char": "知",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "知開三支平",
+        "fan": "陟離",
+        "raw": "ʈie˧",
+        "ipa": "ʈie",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "403e9aff02be0dc3a335",
+        "coda": "∅",
+        "plan": {
+          "sys": 0,
+          "raw": "ʈie",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "ʈie",
+          "parts": [
+            {
+              "c": "ʈ",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "e",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 19,
+        "char": "多",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "端開一歌平",
+        "fan": "得何",
+        "raw": "tɑ˧",
+        "ipa": "tɑ",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "5c00714643704b953abe",
+        "coda": "∅",
+        "plan": {
+          "sys": 0,
+          "raw": "tɑ",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "tɑ",
+          "parts": [
+            {
+              "c": "t",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "ɑ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 20,
+        "char": "少",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "書開三宵上",
+        "fan": "書沼",
+        "raw": "ɕiᴇu˧˥",
+        "ipa": "ɕiɛu",
+        "category": "上",
+        "basis": "pan",
+        "tone": "35",
+        "id": "7e951818dca055a1ce50",
+        "coda": "∅",
+        "plan": {
+          "sys": 0,
+          "raw": "ɕiɛu",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [
+            "ᴇ、ᵚ、ᶤ 分别用 [ɛ]、[ɰ]、短 [ɨ] 近似。"
+          ],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "ɕiɛu",
+          "parts": [
+            {
+              "c": "ɕ",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ɛ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "u",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 1
+        }
+      }
+    ]
+  },
+  "snow": {
+    "info": {
+      "slug": "snow",
+      "title": "江雪",
+      "author": "柳宗元",
+      "source": "https://zh.wikisource.org/zh-hant/%E6%B1%9F%E9%9B%AA",
+      "lines": [
+        "千山鳥飛絕",
+        "萬徑人蹤滅",
+        "孤舟蓑笠翁",
+        "獨釣寒江雪"
+      ],
+      "fan": {
+        "蓑": "蘇禾"
+      },
+      "scheme": "m2",
+      "notes": [
+        "所据古诗文本作「簑」，此处以「蓑」入表，取雨衣义蘇禾切。",
+        "「絕、滅、雪」三个韵脚均按 -t 收尾，适合对照同一韵尾在不同字中的实现。"
+      ]
+    },
+    "rows": [
+      {
+        "number": 1,
+        "char": "千",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "清開四先平",
+        "fan": "蒼先",
+        "raw": "tsʰen˧",
+        "ipa": "tsʰen",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "5bd85753bb3c7b020572",
+        "coda": "n",
+        "plan": {
+          "sys": 0,
+          "raw": "tsʰen",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "tsʰen",
+          "parts": [
+            {
+              "c": "t",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "s",
+              "mods": "ʰ",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "e",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "n",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 2
+        }
+      },
+      {
+        "number": 2,
+        "char": "山",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "生開二山平",
+        "fan": "所閒",
+        "raw": "ʂᵚɛn˧",
+        "ipa": "ʂɰɛn",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "1575ee3a2d65faf41af0",
+        "coda": "n",
+        "plan": {
+          "sys": 0,
+          "raw": "ʂɰɛn",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [
+            "ᴇ、ᵚ、ᶤ 分别用 [ɛ]、[ɰ]、短 [ɨ] 近似。"
+          ],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "ʂɰɛn",
+          "parts": [
+            {
+              "c": "ʂ",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "ɰ",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "ɛ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "n",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 2
+        }
+      },
+      {
+        "number": 3,
+        "char": "鳥",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "端開四蕭上",
+        "fan": "都了",
+        "raw": "teu˧˥",
+        "ipa": "teu",
+        "category": "上",
+        "basis": "pan",
+        "tone": "35",
+        "id": "951f3a23e70eb156a188",
+        "coda": "∅",
+        "plan": {
+          "sys": 7,
+          "raw": "*teuᴮ",
+          "ok": true,
+          "label": "许思莱后汉音",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "teu",
+          "parts": [
+            {
+              "c": "t",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "e",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "u",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 4,
+        "char": "飛",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "幫三C微平",
+        "fan": "甫微",
+        "raw": "pʷiɤi˧",
+        "ipa": "pʷiɤi",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "038674c1a43751f8f3f2",
+        "coda": "∅",
+        "plan": {
+          "sys": 0,
+          "raw": "pʷiɤi",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "pʷiɤi",
+          "parts": [
+            {
+              "c": "p",
+              "mods": "ʷ",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ɤ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 5,
+        "char": "絕",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "從合三仙入",
+        "fan": "情雪",
+        "raw": "dzʷiᴇt꜊",
+        "ipa": "dzʷiɛt",
+        "category": "入",
+        "basis": "pan",
+        "tone": "3",
+        "id": "bae23cb13609cb924ad0",
+        "coda": "t",
+        "plan": {
+          "sys": 0,
+          "raw": "dzʷiɛt",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [
+            "ᴇ、ᵚ、ᶤ 分别用 [ɛ]、[ɰ]、短 [ɨ] 近似。"
+          ],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "dzʷiɛt",
+          "parts": [
+            {
+              "c": "d",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "z",
+              "mods": "ʷ",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ɛ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "t",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 2
+        }
+      },
+      {
+        "number": 6,
+        "char": "萬",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "明三C元去",
+        "fan": "無販",
+        "raw": "mʷiɤn˥˩",
+        "ipa": "mʷiɤn",
+        "category": "去",
+        "basis": "pan",
+        "tone": "51",
+        "id": "5639b878d58139e99b64",
+        "coda": "n",
+        "plan": {
+          "sys": 0,
+          "raw": "mʷiɤn",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "mʷiɤn",
+          "parts": [
+            {
+              "c": "m",
+              "mods": "ʷ",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ɤ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "n",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 7,
+        "char": "徑",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "見開四青去",
+        "fan": "古定",
+        "raw": "keŋ˥˩",
+        "ipa": "keŋ",
+        "category": "去",
+        "basis": "pan",
+        "tone": "51",
+        "id": "d87aa14f22ff87e91a36",
+        "coda": "ŋ",
+        "plan": {
+          "sys": 7,
+          "raw": "*keŋᶜ",
+          "ok": true,
+          "label": "许思莱后汉音",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "keŋ",
+          "parts": [
+            {
+              "c": "k",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "e",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ŋ",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 8,
+        "char": "人",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "日開三真平",
+        "fan": "如鄰",
+        "raw": "ȵin˧",
+        "ipa": "ɲin",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "a24637850b8727f33210",
+        "coda": "n",
+        "plan": {
+          "sys": 0,
+          "raw": "ȵin",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [
+            "舌面音 ȶ、ȡ、ȵ 分别以 [c ɟ ɲ] 近似。"
+          ],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "ɲin",
+          "parts": [
+            {
+              "c": "ɲ",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "n",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 9,
+        "char": "蹤",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "精三鍾平",
+        "fan": "即容",
+        "raw": "tsiʊŋ˧",
+        "ipa": "tsiʊŋ",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "7a3065456e6a5f695f79",
+        "coda": "ŋ",
+        "plan": {
+          "sys": 0,
+          "raw": "tsiʊŋ",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "tsiʊŋ",
+          "parts": [
+            {
+              "c": "t",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "s",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ʊ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ŋ",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 2
+        }
+      },
+      {
+        "number": 10,
+        "char": "滅",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "明三A仙入",
+        "fan": "亡列",
+        "raw": "miᴇt꜊",
+        "ipa": "miɛt",
+        "category": "入",
+        "basis": "pan",
+        "tone": "3",
+        "id": "eb44ea8776a100d1a84a",
+        "coda": "t",
+        "plan": {
+          "sys": 0,
+          "raw": "miɛt",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [
+            "ᴇ、ᵚ、ᶤ 分别用 [ɛ]、[ɰ]、短 [ɨ] 近似。"
+          ],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "miɛt",
+          "parts": [
+            {
+              "c": "m",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ɛ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "t",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 11,
+        "char": "孤",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "見一模平",
+        "fan": "古胡",
+        "raw": "ku̯o˧",
+        "ipa": "kwo",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "00fb8ee9ce2c2d086b34",
+        "coda": "∅",
+        "plan": {
+          "sys": 0,
+          "raw": "kwo",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [
+            "部分短介音读作滑音，其他短音附标未另赋时长。"
+          ],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "kwo",
+          "parts": [
+            {
+              "c": "k",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "w",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "o",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 2
+        }
+      },
+      {
+        "number": 12,
+        "char": "舟",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "章三尤平",
+        "fan": "職流",
+        "raw": "tɕiu˧",
+        "ipa": "tɕiu",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "f099f07ece99244be474",
+        "coda": "∅",
+        "plan": {
+          "sys": 0,
+          "raw": "tɕiu",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "tɕiu",
+          "parts": [
+            {
+              "c": "t",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "ɕ",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "aff": true
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "u",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 2
+        }
+      },
+      {
+        "number": 13,
+        "char": "蓑",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "心合一歌平",
+        "fan": "蘇禾",
+        "raw": "sʷɑ˧",
+        "ipa": "sʷɑ",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "5dc7935bacafba8bc9f0",
+        "coda": "∅",
+        "plan": {
+          "sys": 0,
+          "raw": "sʷɑ",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "sʷɑ",
+          "parts": [
+            {
+              "c": "s",
+              "mods": "ʷ",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "ɑ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 14,
+        "char": "笠",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "來開三侵入",
+        "fan": "力入",
+        "raw": "lip꜊",
+        "ipa": "lip",
+        "category": "入",
+        "basis": "pan",
+        "tone": "3",
+        "id": "6c291264271c8adea489",
+        "coda": "p",
+        "plan": {
+          "sys": 0,
+          "raw": "lip",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "lip",
+          "parts": [
+            {
+              "c": "l",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "p",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 15,
+        "char": "翁",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "影一東平",
+        "fan": "烏紅",
+        "raw": "ʔuŋ˧",
+        "ipa": "ʔuŋ",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "6930f94334840c5f97fc",
+        "coda": "ŋ",
+        "plan": {
+          "sys": 0,
+          "raw": "ʔuŋ",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "ʔuŋ",
+          "parts": [
+            {
+              "c": "ʔ",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "u",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ŋ",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 16,
+        "char": "獨",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "定一東入",
+        "fan": "徒谷",
+        "raw": "duk꜊",
+        "ipa": "duk",
+        "category": "入",
+        "basis": "pan",
+        "tone": "3",
+        "id": "fc0ee8bd0bfde48f279f",
+        "coda": "k",
+        "plan": {
+          "sys": 0,
+          "raw": "duk",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "duk",
+          "parts": [
+            {
+              "c": "d",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "u",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "k",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 17,
+        "char": "釣",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "端開四蕭去",
+        "fan": "多嘯",
+        "raw": "teu˥˩",
+        "ipa": "teu",
+        "category": "去",
+        "basis": "pan",
+        "tone": "51",
+        "id": "af9885d1221cc533a5a4",
+        "coda": "∅",
+        "plan": {
+          "sys": 7,
+          "raw": "*teuᶜ",
+          "ok": true,
+          "label": "许思莱后汉音",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "teu",
+          "parts": [
+            {
+              "c": "t",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "e",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "u",
+              "mods": "",
+              "v": true,
+              "sep": false
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 18,
+        "char": "寒",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "匣開一寒平",
+        "fan": "胡安",
+        "raw": "ɦɑn˧",
+        "ipa": "ɦɑn",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "295b2c14d53c4a680aa5",
+        "coda": "n",
+        "plan": {
+          "sys": 0,
+          "raw": "ɦɑn",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "ɦɑn",
+          "parts": [
+            {
+              "c": "ɦ",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "ɑ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "n",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      },
+      {
+        "number": 19,
+        "char": "江",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "見二江平",
+        "fan": "古雙",
+        "raw": "kᵚɔŋ˧",
+        "ipa": "kɰɔŋ",
+        "category": "平",
+        "basis": "pan",
+        "tone": "33",
+        "id": "a9d2359ef7b2a7307ffd",
+        "coda": "ŋ",
+        "plan": {
+          "sys": 0,
+          "raw": "kɰɔŋ",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [
+            "ᴇ、ᵚ、ᶤ 分别用 [ɛ]、[ɰ]、短 [ɨ] 近似。"
+          ],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "kɰɔŋ",
+          "parts": [
+            {
+              "c": "k",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "ɰ",
+              "mods": "",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "ɔ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ŋ",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 2
+        }
+      },
+      {
+        "number": 20,
+        "char": "雪",
+        "scheme": "m2",
+        "era": "中古 · 切韵",
+        "source": "潘悟云",
+        "position": "心合三仙入",
+        "fan": "相絕",
+        "raw": "sʷiᴇt꜊",
+        "ipa": "sʷiɛt",
+        "category": "入",
+        "basis": "pan",
+        "tone": "3",
+        "id": "6e6db424a553b68828f4",
+        "coda": "t",
+        "plan": {
+          "sys": 0,
+          "raw": "sʷiɛt",
+          "ok": true,
+          "label": "国际音标",
+          "notes": [
+            "ᴇ、ᵚ、ᶤ 分别用 [ɛ]、[ɰ]、短 [ɨ] 近似。"
+          ],
+          "partial": false,
+          "uncertain": false,
+          "ipa": "sʷiɛt",
+          "parts": [
+            {
+              "c": "s",
+              "mods": "ʷ",
+              "v": false,
+              "sep": false
+            },
+            {
+              "c": "i",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "ɛ",
+              "mods": "",
+              "v": true,
+              "sep": false
+            },
+            {
+              "c": "t",
+              "mods": "",
+              "v": false,
+              "sep": false,
+              "final": true
+            }
+          ],
+          "first": 1
+        }
+      }
+    ]
+  }
+}

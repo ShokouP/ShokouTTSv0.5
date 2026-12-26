@@ -1,0 +1,103 @@
+{
+  "repo": "hexgrad/Kokoro-82M",
+  "rev": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+  "files": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "14a726edd3718279eac426630879ff743955b16a",
+      "size": 2351
+    },
+    "kokoro-v1_0.pth": {
+      "rfilename": "kokoro-v1_0.pth",
+      "blobId": "15769c415594dcb424579ba3dfae3085578aac4e",
+      "size": 327212226,
+      "lfs": {
+        "sha256": "496dba118d1a58f5f3db2efc88dbdc216e0483fc89fe6e47ee1f2c53f18ad1e4",
+        "size": 327212226,
+        "pointerSize": 134
+      }
+    },
+    "VOICES.md": {
+      "rfilename": "VOICES.md",
+      "blobId": "ed78a806ffa121525449a848624600eae34037c7",
+      "size": 7625
+    },
+    "README.md": {
+      "rfilename": "README.md",
+      "blobId": "d6dc124205ad567631d14cd8700f1af77a861c3f",
+      "size": 6348
+    },
+    "voices/zm_yunxi.pt": {
+      "rfilename": "voices/zm_yunxi.pt",
+      "blobId": "ab5b4af8e051d3940b7f265e0ff6a113a7a68f2a",
+      "size": 523425,
+      "lfs": {
+        "sha256": "dbe6e1ce7c3dbaf2f5667432947b638b1c6831ccbe154c4610dbcc44f431e27b",
+        "size": 523425,
+        "pointerSize": 131
+      }
+    },
+    "voices/zf_xiaobei.pt": {
+      "rfilename": "voices/zf_xiaobei.pt",
+      "blobId": "98d012c808d0c720f343605125b378c0390e7cfe",
+      "size": 523435,
+      "lfs": {
+        "sha256": "9b76be63dab4f4f96962030acc0126a9aee9728608fbbe115e2b58a2bd504df6",
+        "size": 523435,
+        "pointerSize": 131
+      }
+    },
+    "voices/zm_yunjian.pt": {
+      "rfilename": "voices/zm_yunjian.pt",
+      "blobId": "eca150f12119b9766fa063f658648dadfa5f42df",
+      "size": 523435,
+      "lfs": {
+        "sha256": "76cbf8bad35901d011d9628a2fdceb7b4f1f127e7a3269cb393b3941eb7fc417",
+        "size": 523435,
+        "pointerSize": 131
+      }
+    },
+    "voices/zf_xiaoxiao.pt": {
+      "rfilename": "voices/zf_xiaoxiao.pt",
+      "blobId": "009434acf1f3b1f6430a404af1612ba480b8344c",
+      "size": 523440,
+      "lfs": {
+        "sha256": "cfaf6f2ded1ee56f1ff94fcd2b0e6cdf32e5b794bdc05b44e7439d44aef5887c",
+        "size": 523440,
+        "pointerSize": 131
+      }
+    },
+    "voices/am_michael.pt": {
+      "rfilename": "voices/am_michael.pt",
+      "blobId": "9e71bb84ce59989842ff0695f4119463fa72a35f",
+      "size": 523435,
+      "lfs": {
+        "sha256": "9a443b79a4b22489a5b0ab7c651a0bcd1a30bef675c28333f06971abbd47bd37",
+        "size": 523435,
+        "pointerSize": 131
+      }
+    },
+    "voices/af_heart.pt": {
+      "rfilename": "voices/af_heart.pt",
+      "blobId": "23a296174457c31b22b694f6e07e4e1b558122bf",
+      "size": 523425,
+      "lfs": {
+        "sha256": "0ab5709b8ffab19bfd849cd11d98f75b60af7733253ad0d67b12382a102cb4ff",
+        "size": 523425,
+        "pointerSize": 131
+      }
+    }
+  },
+  "sha256": {
+    "config.json": "5abb01e2403b072bf03d04fde160443e209d7a0dad49a423be15196b9b43c17f",
+    "kokoro-v1_0.pth": "496dba118d1a58f5f3db2efc88dbdc216e0483fc89fe6e47ee1f2c53f18ad1e4",
+    "VOICES.md": "ec7e4941ad7e194af61e3455928528a9ff5360c7c505e412efab27d6a69ea106",
+    "README.md": "91dcabced89db6f109b8786642f50402d3ee87450e8189589b6f85520e7f4d78",
+    "voices/zm_yunxi.pt": "dbe6e1ce7c3dbaf2f5667432947b638b1c6831ccbe154c4610dbcc44f431e27b",
+    "voices/zf_xiaobei.pt": "9b76be63dab4f4f96962030acc0126a9aee9728608fbbe115e2b58a2bd504df6",
+    "voices/zm_yunjian.pt": "76cbf8bad35901d011d9628a2fdceb7b4f1f127e7a3269cb393b3941eb7fc417",
+    "voices/zf_xiaoxiao.pt": "cfaf6f2ded1ee56f1ff94fcd2b0e6cdf32e5b794bdc05b44e7439d44aef5887c",
+    "voices/am_michael.pt": "9a443b79a4b22489a5b0ab7c651a0bcd1a30bef675c28333f06971abbd47bd37",
+    "voices/af_heart.pt": "0ab5709b8ffab19bfd849cd11d98f75b60af7733253ad0d67b12382a102cb4ff"
+  }
+}

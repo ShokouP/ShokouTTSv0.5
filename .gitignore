@@ -8,3 +8,7 @@ __pycache__/
 *.log
 test/.render-*/
 .npm/
+!sktts/samples/*.wav
+sktts/vendor/
+sktts/output*/
+sktts/.venv/
