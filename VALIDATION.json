@@ -1,0 +1,63 @@
+{
+  "version": "1.0.0-beta",
+  "source_commit": "db7803a495ec3532cec9c60ab9dd4b5472b79c9a",
+  "controls": 12,
+  "core_manifest_sha256": "8938e67e8b0133d55563577bd681efb932bb78558797a508f7d5171b9313cde2",
+  "vendor_revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+  "offline": {
+    "python": "3.10.20",
+    "os": "Windows x64",
+    "device": "CPU",
+    "network": "blocked for rendering",
+    "reference": "sktts/checks/R110-cpu.json",
+    "wav_equal": 300,
+    "intervals_equal": 300,
+    "classic_whole_equal": 6,
+    "classic_lines_equal": 24,
+    "reference_gpu_files_checked": 300
+  },
+  "atlas": {
+    "pairs": 31203,
+    "clips": 62406,
+    "gender": [
+      "male",
+      "female"
+    ],
+    "sample_rate": 24000,
+    "frames": 729844317,
+    "master_archive": {
+      "bytes": 1196835946,
+      "name": "SkTTS-1.0.0-beta-voices.zip",
+      "sha256": "fa8299ed61d664fb093406c253fcf1cd98252018789b2e6fbf8dff6eb1402f1b"
+    },
+    "render_trial": [
+      1,
+      6,
+      29,
+      703,
+      6893,
+      14565,
+      20126,
+      31203
+    ],
+    "trial_wavs": 16,
+    "comparison": "CPU and CUDA waveform hashes are device specific. The CPU trial checks 8 pairs, not an independent evaluation or a rerender of the full bank.",
+    "cpu_onset_fixtures_equal": [
+      "06893-female.wav",
+      "14565-female.wav"
+    ],
+    "app_release": "https://github.com/ShokouP/historical-linguistics-lab/releases/tag/v1.3.0",
+    "signed_apk_sha256": "7960a1d1f0b9090feb539815ded12dd3a637a0d525112fd14089ab71027b952f",
+    "matched_app_clips": 62406,
+    "master_sources": {
+      "original": 300,
+      "R110-cuda": 62104,
+      "R110-cpu": 2
+    },
+    "delivered_codecs": {
+      "opus56": 61783,
+      "opus80": 17,
+      "wav": 606
+    }
+  }
+}

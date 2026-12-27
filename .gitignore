@@ -12,3 +12,4 @@ test/.render-*/
 sktts/vendor/
 sktts/output*/
 sktts/.venv/
+!reference/*.wav
